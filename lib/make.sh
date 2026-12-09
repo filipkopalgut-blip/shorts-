@@ -2,7 +2,7 @@
 # usage: make.sh <video_dir> <output_name>
 set -e
 L="$(cd "$(dirname "$0")" && pwd)"
-OUT="${OUT:-$(pwd)/out}"
+OUT="$(realpath -m "${OUT:-out}")"
 cd "$1"
 export PYTHONPATH=$L
 python3 $L/audio_engine.py
