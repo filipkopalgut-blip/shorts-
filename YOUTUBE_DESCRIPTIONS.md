@@ -82,3 +82,20 @@ Sources: the Pisa Tower stabilisation project (international committee led by Mi
 ---
 
 *The descriptions for the first two videos (The Bent Spring That Built Skyscrapers, and Why France Sent a Sheep Into the Sky) are in `/home/user/output/channel/CHANNEL_SETUP.md`, sections 4 and 5.*
+
+---
+
+## 6
+**Title:** Why a Doctor Took the Handle Off a Water Pump
+**Backup titles:** The Pump Handle That Stopped an Epidemic · The Map That Found a Killer · Why Brewery Workers Didn't Get Sick
+
+```
+In 1854 a London doctor asked the city to take the handle off its most popular water pump. People thought he was mad.
+
+Cholera was killing hundreds of people in Soho, and everyone blamed "bad air". Dr John Snow went door to door asking one question, where do you get your water, and marked every death on a map. The deaths clustered around the Broad Street pump. Next door, the brewery workers drank beer and almost never got sick. The handle came off, and later a leaking cesspit was found just a few feet from the well.
+
+Note: the outbreak was already slowing when the handle was removed. What Snow's map proved was that cholera spreads through water.
+Sources: John Snow, "On the Mode of Communication of Cholera" (1855); the Broad Street cholera outbreak of 1854.
+
+#shorts #history #london #science #medicine #didyouknow
+```
