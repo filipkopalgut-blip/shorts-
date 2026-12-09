@@ -82,6 +82,8 @@ def texture(ctx, kind='noise', alpha=0.35, sx=1.0, op=cairo.OPERATOR_SOFT_LIGHT)
     ctx.restore()
 
 INK = hexc('#1a1430')
+SHADE = True      # soft top-light / bottom-shadow on every filled shape (3D look)
+STYLE = 2         # 2 = big round heads (new look), 1 = original bean heads
 
 def shape(ctx, path, fill, ink=True, lw=3.0, tex=None, tex_alpha=0.35, tex_sx=1.0, grad=None):
     """path(ctx) builds path. fill: rgba tuple or pattern."""
@@ -99,6 +101,15 @@ def shape(ctx, path, fill, ink=True, lw=3.0, tex=None, tex_alpha=0.35, tex_sx=1.
         ctx.restore()
     else:
         ctx.fill_preserve()
+    if SHADE and fill is not None and (grad is not None or (len(fill) > 3 and fill[3] > 0.6)):
+        x0, y0, x1, y1 = ctx.fill_extents()
+        if (x1 - x0) * (y1 - y0) > 60:
+            ctx.save(); ctx.clip_preserve()
+            g = cairo.LinearGradient(x0, y0, x0 + (x1 - x0) * 0.35, y1)
+            g.add_color_stop_rgba(0, 1, 0.97, 0.9, 0.22)
+            g.add_color_stop_rgba(0.45, 1, 1, 1, 0.0)
+            g.add_color_stop_rgba(1, 0.08, 0.03, 0.2, 0.26)
+            ctx.set_source(g); ctx.paint(); ctx.restore()
     if ink:
         ctx.set_source_rgba(*INK)
         ctx.set_line_width(lw)
@@ -211,6 +222,11 @@ def text(ctx, s, x, y, size, col, font='DejaVu Serif', bold=True, align='c', ink
 WHITE = hexc('#fbf8f2')
 
 def person(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True, legs_col=None):
+    if STYLE == 2:
+        return person2(ctx, x, y, h, coat, acc, pose, shadow)
+    return person1(ctx, x, y, h, coat, acc, pose, shadow, legs_col)
+
+def person1(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True, legs_col=None):
     """Flat 2D cartoon figure: white bean head, ink outline, stick limbs. feet at (x,y), total height h."""
     p = dict(face=1, armL=12, armR=12, elbL=0, elbR=0, walk=0.0, mouth='flat', look=(0, 0), lean=0.0,
              hat_lift=0.0, item=None, item_ang=0.0, blink=False, squash=0.0)
@@ -320,7 +336,38 @@ def person(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True, legs_
         shape(ctx, poly([(mx - 0.35 * u, my - 0.05 * u), (mx + 0.35 * u, my - 0.05 * u), (mx, my + 0.4 * u)]), INK, ink=False)
     else:
         line(ctx, [(mx - 0.25 * u, my), (mx + 0.25 * u, my)], 0.1 * u)
-    # hats
+    _hats(ctx, acc, p, u, hy, f, ow, ex)
+    # front arm + item
+    ang = p['armR'] if f > 0 else p['armL']
+    elb = p['elbR'] if f > 0 else p['elbL']
+    sx_, sy_ = f * 1.05 * u, sh_y + 0.35 * u
+    a = math.radians(ang) * f
+    L = 1.6 * u
+    ex_, ey_ = sx_ + math.sin(a) * L, sy_ + math.cos(a) * L
+    a2 = a + math.radians(elb) * f
+    hx_, hy_ = ex_ + math.sin(a2) * L, ey_ + math.cos(a2) * L
+    if p['item'] == 'axe':
+        ctx.save(); ctx.translate(hx_, hy_); ctx.rotate(p['item_ang'])
+        shape(ctx, rrect(-0.18 * u, -4.2 * u, 0.36 * u, 4.8 * u, 0.15 * u), hexc('#a8743f'), lw=ow, tex='streak', tex_alpha=0.4, tex_sx=0.5)
+        def blade(c):
+            c.move_to(0.1 * u, -4.1 * u); c.line_to(1.5 * u, -4.7 * u)
+            c.curve_to(1.8 * u, -3.9 * u, 1.8 * u, -3.0 * u, 1.5 * u, -2.6 * u)
+            c.line_to(0.1 * u, -3.1 * u); c.close_path()
+        shape(ctx, blade, hexc('#b9c4d6'), lw=ow)
+        line(ctx, [(1.45 * u, -4.55 * u), (1.6 * u, -2.75 * u)], 0.12 * u, hexc('#ffffff', 0.9))
+        ctx.restore()
+    line(ctx, [(sx_, sy_), (ex_, ey_), (hx_, hy_)], 0.32 * u)
+    shape(ctx, ellipse(hx_, hy_, 0.3 * u, 0.3 * u), WHITE, lw=ow * 0.8)
+    if p['item'] == 'spring':
+        ctx.save(); ctx.translate(hx_, hy_ - 0.2 * u)
+        ctx.new_path(); ctx.move_to(-2.2 * u, 0.3 * u); ctx.curve_to(-1 * u, -0.8 * u, 1 * u, -0.8 * u, 2.2 * u, 0.3 * u)
+        ctx.set_source_rgba(*INK); ctx.set_line_width(0.55 * u); ctx.stroke_preserve()
+        ctx.set_source_rgba(*hexc('#9fb0c6')); ctx.set_line_width(0.32 * u); ctx.stroke()
+        ctx.restore()
+    ctx.restore()
+    return (x + hx_, y + hy_)
+
+def _hats(ctx, acc, p, u, hy, f, ow, ex):
     if acc:
         if 'tophat' in acc:
             ctx.save()
@@ -403,35 +450,6 @@ def person(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True, legs_
             for sgn in (-1, 1):
                 ctx.new_path(); ctx.arc(ex + sgn * 0.45 * u, hy - 0.2 * u, 0.33 * u, 0, 2 * PI)
                 ctx.set_source_rgba(*INK); ctx.set_line_width(0.09 * u); ctx.stroke()
-    # front arm + item
-    ang = p['armR'] if f > 0 else p['armL']
-    elb = p['elbR'] if f > 0 else p['elbL']
-    sx_, sy_ = f * 1.05 * u, sh_y + 0.35 * u
-    a = math.radians(ang) * f
-    L = 1.6 * u
-    ex_, ey_ = sx_ + math.sin(a) * L, sy_ + math.cos(a) * L
-    a2 = a + math.radians(elb) * f
-    hx_, hy_ = ex_ + math.sin(a2) * L, ey_ + math.cos(a2) * L
-    if p['item'] == 'axe':
-        ctx.save(); ctx.translate(hx_, hy_); ctx.rotate(p['item_ang'])
-        shape(ctx, rrect(-0.18 * u, -4.2 * u, 0.36 * u, 4.8 * u, 0.15 * u), hexc('#a8743f'), lw=ow, tex='streak', tex_alpha=0.4, tex_sx=0.5)
-        def blade(c):
-            c.move_to(0.1 * u, -4.1 * u); c.line_to(1.5 * u, -4.7 * u)
-            c.curve_to(1.8 * u, -3.9 * u, 1.8 * u, -3.0 * u, 1.5 * u, -2.6 * u)
-            c.line_to(0.1 * u, -3.1 * u); c.close_path()
-        shape(ctx, blade, hexc('#b9c4d6'), lw=ow)
-        line(ctx, [(1.45 * u, -4.55 * u), (1.6 * u, -2.75 * u)], 0.12 * u, hexc('#ffffff', 0.9))
-        ctx.restore()
-    line(ctx, [(sx_, sy_), (ex_, ey_), (hx_, hy_)], 0.32 * u)
-    shape(ctx, ellipse(hx_, hy_, 0.3 * u, 0.3 * u), WHITE, lw=ow * 0.8)
-    if p['item'] == 'spring':
-        ctx.save(); ctx.translate(hx_, hy_ - 0.2 * u)
-        ctx.new_path(); ctx.move_to(-2.2 * u, 0.3 * u); ctx.curve_to(-1 * u, -0.8 * u, 1 * u, -0.8 * u, 2.2 * u, 0.3 * u)
-        ctx.set_source_rgba(*INK); ctx.set_line_width(0.55 * u); ctx.stroke_preserve()
-        ctx.set_source_rgba(*hexc('#9fb0c6')); ctx.set_line_width(0.32 * u); ctx.stroke()
-        ctx.restore()
-    ctx.restore()
-    return (x + hx_, y + hy_)
 
 def crowd_pose(rng, t, energy=0.0, cheer=0.0):
     return dict(armL=lerp(10, 165, cheer * rng.random()), armR=lerp(10, 165, cheer),
@@ -492,3 +510,187 @@ def add_grain(rgb, frame):
     g = _grain[frame % 8]
     g = np.repeat(np.repeat(g, 2, 0), 2, 1)[..., None]
     return rgb + g * 0.012
+
+# ---------------- style 2: big round heads, cel shading ----------------
+SKINS = ['#fdf8f0', '#fdf8f0', '#fdf8f0', '#f4d2b0', '#e0a070', '#c08050']
+
+def person2(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True):
+    """Big round head, thin stick limbs, shaded tunic. feet at (x,y), total height h.
+    extra pose keys: brow (-1 worried, 0, 1 angry), eyes ('dot', 'happy', 'shut', 'wide'), skin."""
+    p = dict(face=1, armL=12, armR=12, elbL=0, elbR=0, walk=0.0, mouth='flat', look=(0, 0), lean=0.0,
+             hat_lift=0.0, item=None, item_ang=0.0, blink=False, squash=0.0, brow=0, eyes='dot', skin=None)
+    if pose:
+        p.update(pose)
+    acc = acc or {}
+    u = h / 10.0
+    ow = max(1.8, 0.15 * u)
+    f = p['face']
+    skin = hexc(p['skin'] or (acc.get('skin') if isinstance(acc, dict) else None) or '#fdf8f0')
+    ctx.save()
+    if shadow:
+        ctx.save(); ctx.translate(x, y); ctx.scale(2.2 * u, 0.4 * u)
+        ctx.arc(0, 0, 1, 0, 2 * PI)
+        ctx.set_source(radgrad(0, 0, 0, 1, [(0, (0.05, 0.03, 0.15, 0.45)), (1, (0.05, 0.03, 0.15, 0))])); ctx.fill()
+        ctx.restore()
+    ctx.translate(x, y); ctx.rotate(p['lean'])
+    ctx.scale(1 + p['squash'] * 0.4, 1 - p['squash'])
+    hy = -7.85 * u
+    R = 2.05 * u
+    sh_y = -5.55 * u
+    hip_y = -3.25 * u
+    # legs: long thin sticks + small shoes
+    sw = math.sin(p['walk'] * 2 * PI) * 0.7 * u
+    for sgn, ph in ((-1, sw), (1, -sw)):
+        hx = sgn * 0.45 * u
+        fx = sgn * 0.5 * u + ph
+        line(ctx, [(hx, hip_y), (fx, -0.2 * u)], 0.22 * u, INK)
+        shape(ctx, ellipse(fx + f * 0.2 * u, -0.14 * u, 0.36 * u, 0.17 * u), INK, ink=False)
+    def arm_pts(sgn, ang, elb):
+        sx_, sy_ = sgn * 0.95 * u, sh_y + 0.35 * u
+        a = math.radians(ang) * sgn
+        L = 1.45 * u
+        ex, ey = sx_ + math.sin(a) * L, sy_ + math.cos(a) * L
+        a2 = a + math.radians(elb) * sgn
+        return (sx_, sy_), (ex, ey), (ex + math.sin(a2) * L, ey + math.cos(a2) * L)
+    def draw_arm(pts):
+        line(ctx, list(pts), 0.22 * u)
+        shape(ctx, ellipse(pts[2][0], pts[2][1], 0.28 * u, 0.28 * u), skin, lw=ow * 0.7)
+    back = arm_pts(-f, p['armL'] if f > 0 else p['armR'], p['elbL'] if f > 0 else p['elbR'])
+    draw_arm(back)
+    # torso (tunic)
+    cc = hexc(coat) if isinstance(coat, str) else coat
+    dress = 'dress' in acc
+    def bodyp(c):
+        c.move_to(-0.95 * u, sh_y - 0.2 * u)
+        c.curve_to(-0.4 * u, sh_y - 0.45 * u, 0.4 * u, sh_y - 0.45 * u, 0.95 * u, sh_y - 0.2 * u)
+        if dress:
+            c.line_to(2.2 * u, -0.6 * u); c.curve_to(0.8 * u, -0.3 * u, -0.8 * u, -0.3 * u, -2.2 * u, -0.6 * u)
+        else:
+            c.line_to(1.25 * u, hip_y + 0.35 * u); c.curve_to(0.5 * u, hip_y + 0.55 * u, -0.5 * u, hip_y + 0.55 * u, -1.25 * u, hip_y + 0.35 * u)
+        c.close_path()
+    shape(ctx, bodyp, cc, lw=ow)
+    ctx.save(); ctx.new_path(); bodyp(ctx); ctx.clip()
+    # cel shadow on the side away from the light
+    ctx.rectangle(0.35 * u * (1 if f > 0 else -1) - (0 if f > 0 else 3 * u), sh_y - u, 3 * u, 4 * u)
+    ctx.set_source_rgba(0.05, 0.02, 0.15, 0.16); ctx.fill()
+    if 'straps' in acc:
+        col = hexc(acc['straps'] if isinstance(acc.get('straps'), str) else '#f4f0e8')
+        for sgn in (-1, 1):
+            line(ctx, [(sgn * 1.0 * u, sh_y - 0.2 * u), (-sgn * 1.2 * u, hip_y + 0.4 * u)], 0.32 * u, INK)
+            line(ctx, [(sgn * 1.0 * u, sh_y - 0.2 * u), (-sgn * 1.2 * u, hip_y + 0.4 * u)], 0.2 * u, col)
+    if 'belt' in acc:
+        shape(ctx, rect(-2 * u, hip_y - 0.15 * u, 4 * u, 0.35 * u), hexc(acc['belt'] if isinstance(acc.get('belt'), str) else '#3a2a20'), lw=ow * 0.6)
+    if 'stripes' in acc:
+        for k in range(-6, 7):
+            ctx.rectangle(-2 * u, sh_y + k * 0.5 * u, 4 * u, 0.22 * u)
+        ctx.set_source_rgba(1, 1, 1, 0.5); ctx.fill()
+    if 'armor' in acc:
+        for r in range(5):
+            for k in range(-3, 4):
+                ctx.new_path(); ctx.arc(k * 0.42 * u + (r % 2) * 0.21 * u, sh_y + 0.3 * u + r * 0.42 * u, 0.24 * u, 0, PI)
+                ctx.set_source_rgba(0.1, 0.1, 0.2, 0.5); ctx.set_line_width(0.06 * u); ctx.stroke()
+    ctx.restore()
+    ctx.new_path(); bodyp(ctx); ctx.set_source_rgba(*INK); ctx.set_line_width(ow); ctx.stroke()
+    if 'buttons' in acc:
+        for k in range(3):
+            shape(ctx, ellipse(0.1 * u * f, sh_y + (0.55 + k * 0.6) * u, 0.11 * u, 0.11 * u), hexc('#f2c14e'), lw=ow * 0.4)
+    if 'bowtie' in acc:
+        for sgn in (-1, 1):
+            shape(ctx, poly([(0, sh_y), (sgn * 0.42 * u, sh_y - 0.25 * u), (sgn * 0.42 * u, sh_y + 0.25 * u)]), hexc('#c8323c'), lw=ow * 0.6)
+    if 'tie' in acc:
+        shape(ctx, poly([(0, sh_y - 0.1 * u), (0.22 * u, sh_y + 0.2 * u), (0.12 * u, sh_y + 1.6 * u), (0, sh_y + 1.8 * u), (-0.12 * u, sh_y + 1.6 * u), (-0.22 * u, sh_y + 0.2 * u)]), hexc(acc['tie'] if isinstance(acc.get('tie'), str) else '#c8323c'), lw=ow * 0.6)
+    # head
+    hcx = 0
+    grad = radgrad(hcx - 0.6 * u, hy - 0.8 * u, 0.2 * u, R * 1.5, [(0, mix(skin, (1, 1, 1, 1), 0.35)), (0.6, skin), (1, mix(skin, (0.35, 0.25, 0.45, 1), 0.35))])
+    shape(ctx, ellipse(hcx, hy, R, R * 0.97), skin, lw=ow, grad=grad)
+    if 'beard' in acc:
+        def bd(c):
+            c.move_to(-1.95 * u, hy + 0.1 * u)
+            c.curve_to(-1.9 * u, hy + 2.6 * u, 1.9 * u, hy + 2.6 * u, 1.95 * u, hy + 0.1 * u)
+            c.curve_to(1.2 * u, hy + 1.4 * u, -1.2 * u, hy + 1.4 * u, -1.95 * u, hy + 0.1 * u)
+            c.close_path()
+        shape(ctx, bd, hexc(acc['beard'] if isinstance(acc.get('beard'), str) else '#5b4a44'), lw=ow * 0.8)
+    lx, ly = p['look']
+    ex = f * 0.35 * u + lx * 1.2 * u
+    ey = hy - 0.15 * u + ly * u
+    eyes = 'shut' if p['blink'] else p['eyes']
+    for sgn in (-1, 1):
+        exx = ex + sgn * 0.62 * u
+        if eyes == 'happy':
+            ctx.new_path(); ctx.arc(exx, ey + 0.1 * u, 0.22 * u, PI * 1.1, PI * 1.9)
+            ctx.set_source_rgba(*INK); ctx.set_line_width(0.12 * u); ctx.stroke()
+        elif eyes == 'shut':
+            line(ctx, [(exx - 0.2 * u, ey), (exx + 0.2 * u, ey)], 0.11 * u)
+        else:
+            r = 0.2 * u if eyes == 'wide' else 0.16 * u
+            if eyes == 'wide':
+                shape(ctx, ellipse(exx, ey, 0.36 * u, 0.4 * u), WHITE, lw=ow * 0.6)
+            shape(ctx, ellipse(exx, ey, r, r * 1.15), INK, ink=False)
+            shape(ctx, ellipse(exx - 0.05 * u, ey - 0.07 * u, r * 0.32, r * 0.32), WHITE, ink=False)
+        # brows
+        b = p['brow']
+        by_ = ey - 0.55 * u
+        line(ctx, [(exx - 0.25 * u, by_ + sgn * b * 0.14 * u), (exx + 0.25 * u, by_ - sgn * b * 0.14 * u)], 0.11 * u)
+    # cheeks
+    for sgn in (-1, 1):
+        shape(ctx, ellipse(ex + sgn * 1.05 * u, ey + 0.55 * u, 0.32 * u, 0.18 * u), (1.0, 0.45, 0.45, 0.25), ink=False)
+    mx, my = ex, hy + 0.95 * u
+    if 'mustache' in acc:
+        col = hexc(acc['mustache'] if isinstance(acc.get('mustache'), str) else '#3a2a24')
+        for sgn in (-1, 1):
+            shape(ctx, ellipse(mx + sgn * 0.35 * u, my - 0.25 * u, 0.42 * u, 0.16 * u), col, lw=ow * 0.5)
+    m = p['mouth']
+    if m == 'o':
+        shape(ctx, ellipse(mx, my + 0.05 * u, 0.2 * u, 0.26 * u), INK, ink=False)
+    elif m == 'smile':
+        ctx.new_path(); ctx.arc(mx, my - 0.3 * u, 0.42 * u, 0.2 * PI, 0.8 * PI)
+        ctx.set_source_rgba(*INK); ctx.set_line_width(0.12 * u); ctx.stroke()
+    elif m in ('open', 'laugh'):
+        def mo(c):
+            c.move_to(mx - 0.45 * u, my - 0.1 * u); c.line_to(mx + 0.45 * u, my - 0.1 * u)
+            c.curve_to(mx + 0.45 * u, my + 0.55 * u, mx - 0.45 * u, my + 0.55 * u, mx - 0.45 * u, my - 0.1 * u); c.close_path()
+        shape(ctx, mo, INK, ink=False)
+        shape(ctx, ellipse(mx, my + 0.25 * u, 0.22 * u, 0.12 * u), hexc('#e05a6a'), ink=False)
+    elif m == 'grin':
+        shape(ctx, rrect(mx - 0.5 * u, my - 0.2 * u, 1.0 * u, 0.45 * u, 0.15 * u), WHITE, lw=ow * 0.6)
+        for k in (-1, 0, 1):
+            line(ctx, [(mx + k * 0.22 * u, my - 0.2 * u), (mx + k * 0.22 * u, my + 0.25 * u)], 0.05 * u)
+        line(ctx, [(mx - 0.5 * u, my + 0.02 * u), (mx + 0.5 * u, my + 0.02 * u)], 0.05 * u)
+    elif m == 'frown':
+        ctx.new_path(); ctx.arc(mx, my + 0.35 * u, 0.35 * u, 1.2 * PI, 1.8 * PI)
+        ctx.set_source_rgba(*INK); ctx.set_line_width(0.11 * u); ctx.stroke()
+    else:
+        line(ctx, [(mx - 0.25 * u, my), (mx + 0.25 * u, my)], 0.1 * u)
+    # hats: reuse style-1 hats, scaled to the bigger head
+    ctx.save(); ctx.translate(0, hy); ctx.scale(1.42, 1.22); ctx.translate(0, -hy + 0.05 * u)
+    _hats(ctx, {k: v for k, v in acc.items() if k not in ('beard', 'specs')}, p, u, hy, f, ow / 1.3, ex / 1.42)
+    ctx.restore()
+    if 'helmet' in acc:
+        col = hexc(acc['helmet'] if isinstance(acc.get('helmet'), str) else '#9aa4b4')
+        def hm(c):
+            c.move_to(-2.15 * u, hy - 0.2 * u)
+            c.curve_to(-2.2 * u, hy - 2.9 * u, 2.2 * u, hy - 2.9 * u, 2.15 * u, hy - 0.2 * u); c.close_path()
+        shape(ctx, hm, col, lw=ow)
+        shape(ctx, rrect(-2.3 * u, hy - 0.55 * u, 4.6 * u, 0.5 * u, 0.2 * u), hexc('#e0b040'), lw=ow * 0.8)
+    if 'shako' in acc:
+        col = hexc(acc['shako'] if isinstance(acc.get('shako'), str) else '#1e2a3a')
+        shape(ctx, poly([(-1.75 * u, hy - 1.0 * u), (1.75 * u, hy - 1.0 * u), (1.95 * u, hy - 3.4 * u), (-1.95 * u, hy - 3.4 * u)]), col, lw=ow)
+        shape(ctx, rrect(-1.9 * u, hy - 1.25 * u, 3.8 * u, 0.4 * u, 0.15 * u), hexc('#14141e'), lw=ow * 0.7)
+        shape(ctx, poly([(f * 0.3 * u, hy - 0.95 * u), (f * 2.3 * u, hy - 0.75 * u), (f * 1.6 * u, hy - 1.15 * u)]), hexc('#14141e'), lw=ow * 0.6)
+        shape(ctx, ellipse(0, hy - 3.65 * u, 0.32 * u, 0.32 * u), hexc(acc.get('pompom', '#2a8a4a')), lw=ow * 0.6)
+    if 'specs' in acc:
+        for sgn in (-1, 1):
+            ctx.new_path(); ctx.arc(ex + sgn * 0.62 * u, ey, 0.42 * u, 0, 2 * PI)
+            ctx.set_source_rgba(*INK); ctx.set_line_width(0.1 * u); ctx.stroke()
+        line(ctx, [(ex - 0.2 * u, ey), (ex + 0.2 * u, ey)], 0.08 * u)
+    # front arm (+ items)
+    fr = arm_pts(f, p['armR'] if f > 0 else p['armL'], p['elbR'] if f > 0 else p['elbL'])
+    hx_, hy_ = fr[2]
+    if p['item'] == 'musket':
+        ctx.save(); ctx.translate(hx_, hy_); ctx.rotate(p['item_ang'])
+        shape(ctx, rrect(-0.15 * u, -6.0 * u, 0.3 * u, 6.8 * u, 0.1 * u), hexc('#8a5a34'), lw=ow * 0.7)
+        line(ctx, [(0, -6.0 * u), (0, -7.0 * u)], 0.14 * u, hexc('#9aa4b4'))
+        ctx.restore()
+    draw_arm(fr)
+    ctx.restore()
+    return (x + hx_, y + hy_)

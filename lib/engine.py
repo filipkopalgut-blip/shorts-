@@ -6,6 +6,7 @@ sys.path.insert(0, os.getcwd())
 
 V = importlib.import_module('video')
 DUR, SHOTS, TRANS, SHAKES = V.DUR, V.SHOTS, V.TRANS, V.SHAKES
+BG_DOF = getattr(V, 'BG_DOF', 3.0)   # background always a little out of focus (3D depth)
 OUT = 'frames'
 GLIDE = 0.5
 
@@ -52,6 +53,7 @@ def render_scene(sc, t, cam, dof):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     ctx = cairo.Context(surf)
     ctx.save(); setcam(ctx, cam, sc['p_bg'], sc['anchor']); sc['bg'](ctx, t); ctx.restore()
+    dof = max(dof, BG_DOF)
     if dof > 0.5:
         surf.flush()
         arr = np.ndarray((H, W, 4), np.uint8, buffer=surf.get_data())
