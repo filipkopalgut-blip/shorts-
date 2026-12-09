@@ -1,0 +1,9 @@
+models/
+out/
+**/frames/
+**/prev/
+**/__pycache__/
+*.wav
+*.mp4
+**/words.json
+**/m*.png

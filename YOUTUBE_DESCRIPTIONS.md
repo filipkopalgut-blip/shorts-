@@ -1,0 +1,84 @@
+# YouTube descriptions: batch of 5 videos
+
+Each video has a title and a description ready to paste. In YouTube Studio, the title goes in **Title** and the text block goes in **Description**. The descriptions are in English because the videos are in English.
+
+---
+
+## 1
+**Title:** Why the Navy Painted Warships Like Zebras
+
+```
+In 1917, German U-boats were sinking hundreds of ships a month. You can't hide a ship on the open sea, so painter Norman Wilkinson tried the opposite: he painted them in wild, clashing stripes.
+
+The stripes didn't make ships invisible. They made them confusing. Through a periscope, a submarine captain couldn't tell which way a "dazzle" ship was heading or how fast it was going, so his torpedo missed.
+
+Historians still argue about how well dazzle worked, but by the end of the war thousands of ships wore it.
+
+Sources: Norman Wilkinson; Royal Navy dazzle camouflage, 1917–1918.
+
+#shorts #history #ww1 #navy #camouflage #didyouknow
+```
+
+---
+
+## 2
+**Title:** The Hotel That Climbed Out of the Mud
+
+```
+In 1861, Chicago lifted a five-storey brick hotel into the air, with the guests still inside.
+
+Chicago was built on a swamp at the level of the lake, and its streets were rivers of mud. To lay sewers, the city raised its streets by several feet, which left every building below the road. Hundreds of men crawled under the Tremont House with thousands of jackscrews. On a whistle, every man turned his screw a quarter turn at the same moment. Day after day the hotel rose, and some guests never noticed.
+
+Sources: Encyclopedia of Chicago; Chicago Historical Society. The Tremont House was raised in 1861 by Ely, Smith & Pullman (about 500 men and 5,000 jackscrews).
+
+#shorts #history #chicago #engineering #didyouknow
+```
+
+---
+
+## 3
+**Title:** The Penny That Keeps Big Ben on Time
+
+```
+The most famous clock on Earth is kept on time by an old penny.
+
+The Great Clock of Westminster has run since 1859. Heat, frost and wind on its huge hands make it drift a few seconds, so the keepers never touch the hands. They put old pre-decimal pennies on a small tray on top of the pendulum. A penny lifts the pendulum's centre of mass a tiny bit, the pendulum swings a little faster, and the clock gains about two fifths of a second a day.
+
+Source: UK Parliament, "The Great Clock".
+
+#shorts #history #london #bigben #physics #didyouknow
+```
+
+---
+
+## 4
+**Title:** Why the Dutch Flooded Their Own Country
+
+```
+In 1672, France invaded the Dutch Republic with more than 100,000 soldiers, and city after city surrendered. So the Dutch flooded their own land.
+
+Along the Hollandic Water Line they opened the sluices and let the water rise only about knee deep. That was too shallow for boats and too deep to march through, with ditches and canals hidden under the surface. The French waited for winter, but a sudden thaw broke the ice. The strongest army in Europe never reached Amsterdam.
+
+Sources: Dutch Water Defence Lines (UNESCO World Heritage); the Rampjaar (Disaster Year) of 1672; the Franco-Dutch War.
+
+#shorts #history #netherlands #amsterdam #military #didyouknow
+```
+
+---
+
+## 5
+**Title:** Why Engineers Dug Under the Leaning Tower
+
+```
+To stop the Leaning Tower of Pisa from falling, engineers made it sink.
+
+By 1990 the tower leaned so far that it was closed, and experts feared it could collapse. Six hundred tons of lead on the high side helped only a little, and an attempt to freeze the ground made the tower lurch the wrong way. So from 1999 to 2001, long drills pulled small amounts of clay from under the HIGH side. The ground there gently settled and the tower tipped back about 40 cm at the top. It now leans about as much as it did in the early 1800s.
+
+Sources: the Pisa Tower stabilisation project (international committee led by Michele Jamiolkowski, with John Burland); soil extraction 1999–2001; reopened December 2001.
+
+#shorts #history #pisa #italy #engineering #didyouknow
+```
+
+---
+
+*The descriptions for the first two videos (The Bent Spring That Built Skyscrapers, and Why France Sent a Sheep Into the Sky) are in `/home/user/output/channel/CHANNEL_SETUP.md`, sections 4 and 5.*

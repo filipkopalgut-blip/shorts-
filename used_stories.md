@@ -1,0 +1,9 @@
+# Stories already used (never repeat)
+
+- Elisha Otis, 1854: the safety elevator (bent spring + ratchet) - "The Bent Spring That Built Skyscrapers"
+- Montgolfier, 1783: sheep, duck and rooster in the first balloon - "Why France Sent a Sheep Into the Sky"
+- Dazzle camouflage, 1917 (Norman Wilkinson) - "Why the Navy Painted Warships Like Zebras"
+- Raising of Chicago, 1861 (Tremont House, jackscrews) - "The Hotel That Climbed Out of the Mud"
+- Big Ben pennies on the pendulum - "The Penny That Keeps Big Ben on Time"
+- Dutch Water Line, 1672 - "Why the Dutch Flooded Their Own Country"
+- Leaning Tower of Pisa soil extraction, 1999-2001 - "Why Engineers Dug Under the Leaning Tower"
