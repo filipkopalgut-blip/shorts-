@@ -1,6 +1,6 @@
 // Alex Tew and The Million Dollar Homepage (2005-2006).  3D scenes.
 export const DUR = 61.6;
-export const FX = { dof: true, aperture: 0.012, maxblur: 0.025 };
+export const FX = { dof: true, aperture: 0.0035, maxblur: 0.012 };
 
 const ALEX = { coat: '#2aa05a', pants: '#2a2a44', buttons: null, eye: '#4a7ab8', browColor: '#6a3a1a', skin: '#fde6d4' };
 const MUM = { coat: '#ff6aa8', pants: '#2a2a44', buttons: null, eye: '#4a7ab8', skin: '#fde2cc' };

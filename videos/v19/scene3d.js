@@ -1,6 +1,6 @@
 // David Phillips, "the Pudding Guy" (1999): 12,150 pudding cups -> 1.25 million air miles.  3D scenes.
 export const DUR = 64.0;
-export const FX = { dof: true, aperture: 0.012, maxblur: 0.025 };
+export const FX = { dof: true, aperture: 0.0035, maxblur: 0.012 };
 
 const DAVE = { coat: '#ff8a3c', pants: '#2a4a7a', buttons: null, glasses: true, eye: '#3a6a3a', browColor: '#3a2618', skin: '#fde2cc' };
 

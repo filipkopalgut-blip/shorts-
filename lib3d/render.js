@@ -7,10 +7,12 @@ const workers = parseInt(process.argv[3] || '3');
 const preview = process.argv.slice(4).map(Number);
 const FPS = 30;
 (async () => {
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files', '--disable-web-security'] });
+  const ARGS = { args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files', '--disable-web-security'] };
+  const b = await chromium.launch(ARGS);
+  const browsers = [b];
   const url = 'file://' + __dirname + '/render.html?video=' + encodeURIComponent('file://' + dir + '/scene3d.js');
-  async function page() {
-    const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  async function page(br = b) {
+    const p = await br.newPage({ viewport: { width: 1080, height: 1920 } });
     p.on('pageerror', e => console.log('PAGE ERROR', e.message));
     p.on('console', m => { if (m.type() === 'error') console.log('CONSOLE', m.text()); });
     await p.goto(url); await p.waitForFunction('window.ready', null, { timeout: 120000 });
@@ -32,8 +34,10 @@ const FPS = 30;
   const N = Math.round(DUR * FPS);
   fs.mkdirSync(dir + '/raw', { recursive: true });
   let next = 0, done = 0; const t0 = Date.now();
-  await Promise.all(Array.from({ length: workers }, async () => {
-    const p = await page();
+  // one browser per worker: each gets its own (software) GPU process, so workers really run in parallel
+  await Promise.all(Array.from({ length: workers }, async (_, wi) => {
+    const br = wi === 0 ? b : await chromium.launch(ARGS); if (wi) browsers.push(br);
+    const p = await page(br);
     while (true) {
       const fi = next++; if (fi >= N) break;
       const f = `${dir}/raw/f${String(fi).padStart(5, '0')}.jpg`;
@@ -41,5 +45,5 @@ const FPS = 30;
       if (++done % 150 === 0) console.log(done, '/', N, ((Date.now() - t0) / 1000).toFixed(0) + 's');
     }
   }));
-  await b.close();
+  for (const br of browsers) await br.close();
 })();

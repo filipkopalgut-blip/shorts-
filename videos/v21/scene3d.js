@@ -1,6 +1,6 @@
 // Michel Lotito, "Monsieur Mangetout", eats a Cessna 150 (1978-1980).  3D scenes.
 export const DUR = 61.0;
-export const FX = { dof: true, aperture: 0.012, maxblur: 0.025 };
+export const FX = { dof: true, aperture: 0.0035, maxblur: 0.012 };
 
 const MICH = { coat: '#1a4ad0', pants: '#2a2a34', buttons: null, stripes: '#ffffff', eye: '#4a2a10', browColor: '#1a1a1a', skin: '#f6d8c0', mustache: '#1a1a1a' };
 const DOC = { coat: '#ffffff', pants: '#3a3a4a', buttons: '#c8ccd4', glasses: true, eye: '#3a6a9a', skin: '#fde2cc' };

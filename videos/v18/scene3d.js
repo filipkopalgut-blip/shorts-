@@ -1,6 +1,6 @@
 // John Leonard vs Pepsi: the Harrier jet for 7,000,000 points (1995-1999).  3D scenes.
 export const DUR = 65.6;
-export const FX = { dof: true, aperture: 0.012, maxblur: 0.025 };
+export const FX = { dof: true, aperture: 0.0035, maxblur: 0.012 };
 
 const JOHN = { coat: '#2a6ad0', pants: '#3a3a4a', buttons: null, eye: '#3a6a9a', browColor: '#5a3a1a', skin: '#fde2cc' };
 const TEEN = { coat: '#ff3a5a', pants: '#2a2a34', buttons: null, eye: '#4a2a10', skin: '#e8b890' };
@@ -117,8 +117,8 @@ export function build(WD) {
     const j = jet(); s.add(j); const pilot = sph(0.2, '#fde2cc', { seg: 16 }); j.add(at(pilot, 1.3, 0.42, 0));
     const kids = WD.crowd(s, 12, { x0: -7, x1: 7, z0: 2.5, z1: 4.0, seed: 18, scale: 0.85 });
     const puff = dust(s);
-    const tag = sign('7,000,000 PTS', 5.6, 1.3, '#ffd23f', BLUE, 'bold 150px DejaVu Sans', BLUE, 1024, 240); s.add(tag);
-    const name = sign('HARRIER FIGHTER', 5.6, 0.9, BLUE, '#ffffff', 'bold 120px DejaVu Sans', '#ffffff', 1024, 170); s.add(name);
+    const tag = sign('7,000,000 PTS', 4.4, 1.0, '#ffd23f', BLUE, 'bold 150px DejaVu Sans', BLUE, 1024, 240); s.add(tag);
+    const name = sign('HARRIER FIGHTER', 4.4, 0.7, BLUE, '#ffffff', 'bold 120px DejaVu Sans', '#ffffff', 1024, 170); s.add(name);
     const cans = []; for (let k = 0; k < 14; k++) { const c = can(k % 3 === 0 ? RED : BLUE); s.add(c); cans.push(c); }
     const price = sign('$30,000,000+', 5.4, 1.2, '#2aa05a', '#ffffff', 'bold 150px DejaVu Sans', '#ffffff', 1024, 230); s.add(price);
     const cheap = sign('$700,000', 4.2, 1.1, '#ffffff', RED, 'bold 150px DejaVu Sans', RED, 1024, 260); s.add(cheap);
