@@ -1,0 +1,26 @@
+<html><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as WD from './world.js';
+const { THREE } = WD;
+const params = new URLSearchParams(location.search);
+const V = await import(params.get('video'));
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(WD.W, WD.H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const cam = new THREE.PerspectiveCamera(35, WD.W / WD.H, 0.1, 400);
+const scenes = V.build(WD);
+window.renderFrame = (t) => {
+  const i = WD.shotIndex(V.SHOTS, t);
+  const sh = V.SHOTS[i];
+  const t1 = i + 1 < V.SHOTS.length ? V.SHOTS[i + 1].t : V.DUR;
+  const sc = scenes[sh.s];
+  sc.userData.update.forEach(f => f(t, sh));
+  WD.applyCam(cam, sh, (t - sh.t) / Math.max(0.1, t1 - sh.t), t);
+  renderer.toneMappingExposure = sc.userData.exp;
+  renderer.render(sc, cam);
+  return i;
+};
+window.ready = true;
+</script></body></html>

@@ -6,7 +6,8 @@ sys.path.insert(0, os.getcwd())
 
 V = importlib.import_module('video')
 DUR, SHOTS, TRANS, SHAKES = V.DUR, V.SHOTS, V.TRANS, V.SHAKES
-BG_DOF = getattr(V, 'BG_DOF', 3.0)   # background always a little out of focus (3D depth)
+BG_DOF = getattr(V, 'BG_DOF', 3.0)
+PUNCH = getattr(V, 'PUNCH', False)   # richer colour / contrast pass   # background always a little out of focus (3D depth)
 OUT = 'frames'
 GLIDE = 0.5
 
@@ -66,6 +67,8 @@ def render_scene(sc, t, cam, dof):
     rgb = surf_to_rgb(surf)
     rgb = bloom(rgb, amt=sc['bloom'])
     rgb = grade(rgb, **sc['grade'])
+    if PUNCH:
+        rgb = punch(rgb, **(PUNCH if isinstance(PUNCH, dict) else {}))
     return rgb
 
 def scene_frame(i, t, whip=0.0, whipdir=(1, 0)):
@@ -147,7 +150,7 @@ def frame(fi):
             rgb = scene_frame(i - 1, t) * (1 - a) + scene_frame(i, t) * a
     if rgb is None:
         rgb = scene_frame(i, t)
-    rgb = rgb * vignette()
+    rgb = rgb * (vignette() if not PUNCH else vignette() ** 1.6)
     rgb = add_grain(rgb, fi)
     rgb = draw_caption(np.clip(rgb, 0, 1), t)
     return (np.clip(rgb, 0, 1) * 255).astype(np.uint8)

@@ -9,3 +9,6 @@ out/
 **/m*.png
 **/render.log
 **/make.out
+lib3d/node_modules/
+**/raw/
+**/prev3d/

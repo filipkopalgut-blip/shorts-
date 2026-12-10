@@ -694,3 +694,13 @@ def person2(ctx, x, y, h, coat='#3a6f8f', acc=None, pose=None, shadow=True):
     draw_arm(fr)
     ctx.restore()
     return (x + hx_, y + hy_)
+
+# ---------------- "punch" look: richer colour, deeper blacks (Rick's-Clips-like) ----------------
+def punch(rgb, contrast=1.18, vib=0.55, crush=0.03):
+    rgb = np.clip(rgb, 0, 1)
+    rgb = 0.5 + (rgb - 0.5) * contrast
+    mx = rgb.max(axis=2, keepdims=True); mn = rgb.min(axis=2, keepdims=True)
+    s = mx - mn
+    g = rgb.mean(axis=2, keepdims=True)
+    rgb = g + (rgb - g) * (1 + vib * (1 - s))
+    return (rgb - crush) / (1 - crush)

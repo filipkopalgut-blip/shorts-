@@ -167,3 +167,20 @@ Sources: Finnish Reindeer Herders' Association (Paliskuntain yhdistys), 2014; ne
 
 #shorts #finland #reindeer #lapland #science #didyouknow
 ```
+
+---
+
+## 11
+**Title:** Why a Man Mailed an Entire Bank
+**Backup titles:** The Bank That Came by Mail · Why a Town Got Its Bank Through the Post Office · The Loophole Built Brick by Brick
+
+```
+What if you tried to mail an entire bank through the post office? In 1916, one man in Utah did exactly that.
+
+William H. Coltharp was building the Bank of Vernal in a remote Utah town far from any railroad. Shipping bricks by freight cost several times more than the bricks themselves. But the brand-new U.S. Parcel Post service (started in 1913) would carry packages up to 50 pounds anywhere, and the post office had to deliver them. So the bricks were packed into small crates just under the limit and mailed, wagon load after wagon load, over the mountains. The bank still stands in Vernal today, and soon after, the Post Office changed its rules so nobody could mail a building again.
+
+Note: figures are approximate; accounts give around 15,000 to 80,000 bricks (often quoted as about 40 tons) and freight costs of roughly four times the parcel rate. The new limit was 200 lbs per day per sender.
+Sources: Smithsonian National Postal Museum, "The Bank That Was Mailed"; Utah Historical Society; Bank of Vernal / "Parcel Post Bank" history.
+
+#shorts #history #utah #postoffice #loophole #didyouknow
+```
