@@ -14,3 +14,5 @@
 - Finland reflective paint on reindeer antlers, 2014 - "Why Finland Painted Its Reindeer"
 - Bank of Vernal mailed brick by brick via Parcel Post, Utah 1916 - "Why a Man Mailed an Entire Bank" (first 3D video)
 - Taxis of the Marne, Paris September 1914, meters running, army paid the fares - "Why Paris Sent Soldiers to War in Taxis" (3D)
+- Kami-Shirataki station kept open for one high school girl, Hokkaido, closed March 2016 - "Why a Train Kept Stopping for One Girl" (3D, modern story)
+- American Airlines AAirpass lifetime first-class pass, $250k (1981), revoked 2008 - "Why a Man Flew to London Just for Lunch" (3D, modern story)

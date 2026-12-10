@@ -201,3 +201,37 @@ Sources: Musée de l'Armée (Paris); Imperial War Museums, "The Taxis of the Mar
 
 #shorts #history #ww1 #paris #taxi #didyouknow
 ```
+
+---
+
+## 13
+**Title:** Why a Train Kept Stopping for One Girl
+**Backup titles:** The Station That Stayed Open for One Student · Why Japan Kept a Station Open Just for Her · The Loneliest Station in Japan
+
+```
+What if a train stopped at a station every single day, just for one person? In Japan, that really happened.
+
+Kami-Shirataki was a tiny station on the Sekihoku Line in snowy Hokkaido. So few people used it that JR Hokkaido planned to close it. But one high school student still took the train from there to school every morning and back every evening. The railway decided to keep the station open until she graduated. Twice a day, through blizzards and deep snow, the train stopped for her. In March 2016 she graduated, and a few days later, on 26 March 2016, the station closed for good.
+
+Note: JR Hokkaido said the closure was planned for 2016 anyway; the story of the station "kept open for one girl" was widely reported in Japanese and international media at the time.
+Sources: JR Hokkaido timetable changes, March 2016; CCTV News and other international coverage (January 2016); Japan Today.
+
+#shorts #japan #hokkaido #train #wholesome #didyouknow
+```
+
+---
+
+## 14
+**Title:** Why a Man Flew to London Just for Lunch
+**Backup titles:** The Lifetime Ticket That Cost an Airline Millions · Why an Airline Took Back a Golden Pass · The Deal That Was Too Good
+
+```
+What if you paid once, and could fly first class anywhere, for the rest of your life? One man actually did.
+
+In 1981, American Airlines needed cash fast, so it began selling the AAirpass: unlimited lifetime first-class travel for $250,000, plus extra for a companion pass. A Chicago businessman bought one in 1987 and later a companion pass. He flew constantly: to London for lunch, across the country on a whim, and he often gave the companion seat to strangers he met. Over the years he took more than 10,000 flights. The airline realised the passes were costing it far more than they had earned, sent investigators to watch how they were used, and in December 2008 revoked his pass.
+
+Note: figures are as reported in the press; the companion pass cost about $150,000. The case ended in a lawsuit between the passholder and the airline.
+Sources: Los Angeles Times / Chicago Tribune, "Unlimited first-class airfare for life? It sounded like a good idea" (2012); news coverage of the AAirpass lawsuits.
+
+#shorts #airline #firstclass #money #crazystory #didyouknow
+```

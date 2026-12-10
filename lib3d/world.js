@@ -359,3 +359,67 @@ export function applyCam(cam, shot, u, t) {
   cam.position.set(p[0] + hx, p[1] + hy, p[2]); cam.lookAt(l[0], l[1], l[2]);
   cam.fov = lerp(a.fov || 35, b.fov || a.fov || 35, k); cam.updateProjectionMatrix();
 }
+
+// ---------------- richer environments ----------------
+// puffy clouds: clusters of soft spheres; returns group (call .drift(t))
+export function clouds(scene, { n = 10, y = 30, spread = 120, z = -60, color = '#ffffff', ei = 0.25, size = 6, seed = 3, depth = 40 } = {}) {
+  const g = new THREE.Group(); const r = rnd(seed);
+  const m = new THREE.MeshStandardMaterial({ color, roughness: 1, emissive: new THREE.Color(color), emissiveIntensity: ei, flatShading: false });
+  for (let k = 0; k < n; k++) {
+    const c = new THREE.Group(); const s = size * (0.6 + r() * 0.8);
+    const puffs = 5 + Math.floor(r() * 4);
+    for (let j = 0; j < puffs; j++) {
+      const p = new THREE.Mesh(new THREE.SphereGeometry(s * (0.45 + r() * 0.35), 20, 12), m);
+      p.position.set((j - puffs / 2) * s * 0.45, (r() - 0.3) * s * 0.35, (r() - 0.5) * s * 0.4); p.scale.y = 0.7; c.add(p);
+    }
+    c.position.set((r() - 0.5) * spread, y + (r() - 0.5) * 8, z - r() * depth); g.add(c);
+  }
+  g.drift = (t, v = 0.4) => g.children.forEach((c, k) => { c.position.x += 0; c.userData.x0 ??= c.position.x; c.position.x = c.userData.x0 + t * v * (0.6 + (k % 3) * 0.3); });
+  scene.add(g); return g;
+}
+// far mountain range with optional snow caps
+export function mountains(scene, { z = -80, n = 9, spread = 200, h = 30, color = '#5a6a8a', snow = '#ffffff', seed = 7, x0 = 0 } = {}) {
+  const g = new THREE.Group(); const r = rnd(seed);
+  for (let k = 0; k < n; k++) {
+    const hh = h * (0.6 + r() * 0.7), rad = hh * (0.9 + r() * 0.5);
+    const geo = new THREE.ConeGeometry(rad, hh, 9, 4); const p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) { const yv = p.getY(i); if (yv < hh / 2 - 0.01) { p.setX(i, p.getX(i) * (0.85 + r() * 0.3)); p.setZ(i, p.getZ(i) * (0.85 + r() * 0.3)); } }
+    geo.computeVertexNormals();
+    const m = mesh(geo, mat(color, { rough: 0.95, extra: { flatShading: true } }), { cast: false });
+    m.position.set(x0 + (k / (n - 1) - 0.5) * spread + (r() - 0.5) * 15, hh / 2 - 1, z - r() * 30); g.add(m);
+    if (snow) { const cap = mesh(new THREE.ConeGeometry(rad * 0.36, hh * 0.36, 9, 1), mat(snow, { rough: 0.8, extra: { flatShading: true } }), { cast: false }); cap.position.set(m.position.x, m.position.y + hh * 0.32 + 0.05, m.position.z); g.add(cap); }
+  }
+  scene.add(g); return g;
+}
+// falling snow / particles; returns update(t)
+export function snowfall(scene, { n = 1500, w = 40, h = 20, d = 40, cx = 0, cz = 0, size = 0.09, speed = 1.2, color = '#ffffff', wind = 0.3 } = {}) {
+  const pos = new Float32Array(n * 3); const r = rnd(11); const base = [];
+  for (let i = 0; i < n; i++) { base.push([cx + (r() - 0.5) * w, r() * h, cz + (r() - 0.5) * d, r() * 6.28]); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const c = document.createElement('canvas'); c.width = c.height = 32; const g2 = c.getContext('2d');
+  const gr = g2.createRadialGradient(16, 16, 0, 16, 16, 16); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g2.fillStyle = gr; g2.fillRect(0, 0, 32, 32);
+  const m = new THREE.PointsMaterial({ color, size, map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false });
+  const pts = new THREE.Points(geo, m); scene.add(pts);
+  const upd = (t, k = 1) => { for (let i = 0; i < n; i++) { const b = base[i]; pos[i * 3] = b[0] + Math.sin(t * 0.8 + b[3]) * 0.4 + t * wind * k; pos[i * 3] = ((pos[i * 3] - cx + w / 2) % w + w) % w + cx - w / 2; pos[i * 3 + 1] = ((b[1] - t * speed * k * (0.7 + (i % 5) * 0.12)) % h + h) % h; pos[i * 3 + 2] = b[2]; } geo.attributes.position.needsUpdate = true; };
+  upd(0); pts.userData.update = upd; return pts;
+}
+export function stars(scene, n = 200, r0 = 120, seed = 5) {
+  const pos = new Float32Array(n * 3); const r = rnd(seed);
+  for (let i = 0; i < n; i++) { const a = r() * Math.PI * 2, e = 0.15 + r() * 1.2; pos[i * 3] = Math.cos(a) * Math.cos(e) * r0; pos[i * 3 + 1] = Math.sin(e) * r0; pos[i * 3 + 2] = Math.sin(a) * Math.cos(e) * r0; }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const p = new THREE.Points(geo, new THREE.PointsMaterial({ color: '#ffffff', size: 0.7, fog: false })); scene.add(p); return p;
+}
+export function sunDisk(scene, x, y, z, r = 8, color = '#ffd27a') {
+  const s = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), new THREE.MeshBasicMaterial({ color, fog: false, toneMapped: false })); s.position.set(x, y, z); scene.add(s);
+  const halo = new THREE.Mesh(new THREE.SphereGeometry(r * 1.8, 24, 16), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.25, fog: false, depthWrite: false })); halo.position.copy(s.position); scene.add(halo);
+  return s;
+}
+// hair helper for person(): adds a hair cap (+ optional bob / ponytail)
+export function hair(P, color = '#2a1a18', style = 'bob') {
+  const m = mat(color, { rough: 0.5 });
+  const cap = mesh(new THREE.SphereGeometry(0.76, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.55), m); cap.rotation.x = -0.25; cap.position.set(0, 0.04, -0.04); P.head.add(cap);
+  if (style === 'bob') for (const sx of [-1, 1]) { const s = mesh(new THREE.SphereGeometry(0.34, 20, 14), m); s.scale.set(0.7, 1.25, 1); s.position.set(sx * 0.62, -0.18, -0.08); P.head.add(s); }
+  if (style === 'pony') { const s = mesh(new THREE.CapsuleGeometry(0.17, 0.5, 6, 12), m); s.position.set(0, -0.2, -0.75); s.rotation.x = 0.4; P.head.add(s); }
+  const bang = mesh(new THREE.SphereGeometry(0.5, 24, 12), m); bang.scale.set(1.3, 0.35, 0.6); bang.position.set(0, 0.6, 0.38); bang.rotation.x = -0.3; P.head.add(bang);
+  return P;
+}
