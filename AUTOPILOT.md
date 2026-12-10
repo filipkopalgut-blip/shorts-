@@ -27,7 +27,8 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
    - QA: LUFS about -14, peak -2 to -4 dB, brightness 130-170, saturation 95-130.
      Fix by re-encoding from `frames/` with ffmpeg `eq` if needed (darkening raises measured
      saturation, so pair gamma ~0.8 with saturation ~0.72). Keep every mp4 under 95 MB (GitHub limit 100 MB):
-     use `-crf 21 -maxrate 11M -bufsize 22M`.
+     use `-crf 21 -maxrate 11M -bufsize 22M`. For washed-out white scenes use
+     `curves=all='0/0 0.5/0.38 1/0.78',eq=saturation=1.4` (v19); for low saturation alone `eq=saturation=1.3` (v21).
    - Add title/description/sources/hashtags to `YOUTUBE_DESCRIPTIONS.md`, story to `used_stories.md`.
 5. **Publish.** `git add -f out/*.mp4`, commit, push to `main`. Repo is public, so verify
    `https://raw.githubusercontent.com/filipkopalgut-blip/shorts-/main/out/<urlencoded>` returns 200,
