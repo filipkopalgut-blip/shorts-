@@ -286,3 +286,71 @@ Sources: Google Security Blog, Vulnerability Reward Program 2015 year in review 
 
 #shorts #google #internetstory #bugbounty #wholesome #didyouknow
 ```
+
+---
+
+## 18
+**Title:** Why a Student Tried to Buy a Fighter Jet From Pepsi
+**Backup titles:** The Pepsi Points Harrier Jet · 7 Million Points for a Fighter Jet · He Sued Pepsi for a Jet
+
+```
+What if you saw a fighter jet in a soda commercial and decided to actually collect it? In 1995, 21-year-old student John Leonard did.
+
+Pepsi's "Pepsi Stuff" ad ended with a teenager landing a Harrier jump jet at school: "Harrier fighter, 7,000,000 Pepsi points." The rules let you buy missing points for 10 cents each, so John raised about $700,000 from investors and mailed Pepsi 15 real points and a check for $700,008.50. Pepsi refused, John sued, and in 1999 a federal judge ruled that no reasonable person could take the ad seriously. Pepsi re-shot the commercial with a new price: 700,000,000 points.
+
+Note: the jet's value is often quoted at over $30 million; the case is Leonard v. PepsiCo, Inc. (S.D.N.Y. 1999).
+Sources: Leonard v. PepsiCo, Inc., 88 F. Supp. 2d 116 (S.D.N.Y. 1999); Netflix documentary "Pepsi, Where's My Jet?" (2022); news coverage.
+
+#shorts #pepsi #fighterjet #lawsuit #crazystory #didyouknow
+```
+
+---
+
+## 19
+**Title:** Why a Man Bought 12,000 Cups of Pudding
+**Backup titles:** The Pudding Guy · Free Flights for Life With Pudding · How Pudding Earned 1.2 Million Air Miles
+
+```
+What if you could fly for free for the rest of your life just by buying chocolate pudding? In 1999, civil engineer David Phillips did.
+
+A Healthy Choice promotion gave frequent flyer miles for product barcodes, doubled before the end of May. The cheapest item was a single pudding cup at about 25 cents, and every cup had its own barcode. He bought more than 12,000 cups for around $3,140, donated the pudding to food banks, and Salvation Army volunteers peeled off the barcodes for him. He earned over 1.25 million miles and lifetime gold status, and his story later inspired the Adam Sandler film "Punch-Drunk Love" (2002).
+
+Note: figures as reported in the press (12,150 cups, $3,140, about 1,253,000 miles, a tax write-off of about $815).
+Sources: news coverage of David Phillips, "the Pudding Guy" (2000); interviews; reports on the inspiration for "Punch-Drunk Love".
+
+#shorts #pudding #airmiles #loophole #crazystory #didyouknow
+```
+
+---
+
+## 20
+**Title:** Why a Student Sold Pixels for 1 Dollar Each
+**Backup titles:** The Million Dollar Homepage · He Sold One Million Pixels · $1 a Pixel Made Him a Millionaire
+
+```
+What if you could make a million dollars selling something nobody can even hold? In August 2005, 21-year-old British student Alex Tew did.
+
+To pay for university he built The Million Dollar Homepage: a page of 1,000 × 1,000 pixels, sold at $1 a pixel (in 10 × 10 blocks), each with a logo and a link. Blogs, newspapers and TV picked it up, and companies from all over the world bought space. Within about four months almost every pixel was sold; the final 1,000 pixels went on eBay in January 2006 for $38,100. In total the page made $1,037,100.
+
+Note: many of the links on the page no longer work today; figures as reported by Alex Tew and the press.
+Sources: milliondollarhomepage.com; BBC News coverage (2005-2006); news reports on the eBay auction (January 2006).
+
+#shorts #internetstory #startup #money #entrepreneur #didyouknow
+```
+
+---
+
+## 21
+**Title:** Why a Man Ate an Entire Airplane
+**Backup titles:** Monsieur Mangetout · The Man Who Ate a Cessna · He Ate a Plane Piece by Piece
+
+```
+What if you ate an entire airplane, piece by piece? Between 1978 and 1980, Frenchman Michel Lotito did.
+
+Known on stage as Monsieur Mangetout ("Mister Eats Everything"), he could eat glass, metal and rubber. Doctors reported an unusually thick stomach lining and strong digestive acids. Over his career he ate bicycles, shopping carts, TV sets and even a coffin. His biggest challenge was a Cessna 150, cut into small pieces and eaten at about a kilogram a day with mineral oil and water. Guinness World Records gave him a brass plaque for the strangest diet, and he ate that too.
+
+Note: do not try this: it was a medical rarity. Numbers (18 bicycles, 15 shopping carts, 7 TV sets) are as commonly reported.
+Sources: Guinness World Records; obituaries of Michel Lotito (2007, e.g. The Guardian, BBC); news coverage.
+
+#shorts #weird #worldrecord #airplane #crazystory #didyouknow
+```

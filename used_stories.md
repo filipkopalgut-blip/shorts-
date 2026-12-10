@@ -19,3 +19,7 @@
 - Laszlo Hanyecz, Bitcoin Pizza Day, 22 May 2010, 10,000 BTC for two pizzas - "Why a Man Paid 10,000 Bitcoin for Two Pizzas" (3D, modern, face v2)
 - Kyle MacDonald, one red paperclip traded to a house in Kipling, Saskatchewan (2005-2006) - "Why a Man Traded a Paperclip for a House" (3D, modern)
 - Sanmay Ved buys google.com for $12 (Sep 2015), $6,006.13 reward doubled for charity - "Why a Man Bought Google.com for 12 Dollars" (3D, modern)
+- John Leonard vs Pepsi, Harrier jet for 7,000,000 Pepsi Points (1995-1999), ad re-shot at 700 million - "Why a Student Tried to Buy a Fighter Jet From Pepsi" (3D, modern, DOF + captions v2)
+- David Phillips "the Pudding Guy", 12,150 pudding cups for 1.25 million air miles (1999), inspired Punch-Drunk Love - "Why a Man Bought 12,000 Cups of Pudding" (3D, modern)
+- Alex Tew, The Million Dollar Homepage, $1 a pixel (2005), last 1,000 pixels on eBay for $38,100 - "Why a Student Sold Pixels for 1 Dollar Each" (3D, modern)
+- Michel Lotito "Monsieur Mangetout" eats a Cessna 150 (1978-1980), then the Guinness plaque - "Why a Man Ate an Entire Airplane" (3D)
