@@ -33,7 +33,18 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
    If the repo is private again, do not publish; tell the owner.
 6. Report to the owner in Slovak: what was made, when it posts, what analytics showed.
 
-## Improve over time
-Each batch must try at least one concrete improvement (new lib3d helper, better
-lighting/materials, smoother animation/physics, better SFX/music, sharper hook) and
-note it in `ANALYTICS.md` so its effect can be measured.
+## Improve over time (owner wants BIG, clearly visible differences)
+Every batch must ship at least one **big, visible upgrade** (not a tweak), take the next one from
+the roadmap below, log it in `ANALYTICS.md`, and send the owner a before/after frame comparison
+(same kind of shot, old video vs new) with a one-line explanation in Slovak.
+
+Roadmap (in order, reorder if analytics suggest otherwise):
+1. Characters: real faces with expressions (mouth moves with narration, blinking, eyebrows), hands, better clothes.
+2. Lighting: soft shadows, rim light, volumetric god-rays, fog, sky gradients, golden hour / neon night looks.
+3. Materials: PBR textures (wood, brick, metal, fabric), reflections, procedural detail, grass/foliage.
+4. Camera: smooth dolly / orbit / push-in moves, depth-of-field, motion blur, whip-pan transitions.
+5. Physics/animation: walk cycles, secondary motion (hair, cloth), particles (dust, sparks, water, smoke), crowds.
+6. Sound: background music bed with ducking, richer SFX layers, impact hits on reveals.
+7. Text/graphics: animated keyword pop-ups, maps with animated routes, counters, icons.
+8. Story: stronger hooks, faster cuts in the first 3 s, cliffhanger before "You see".
+Raise the bar every time: each new batch must look better than the previous one side by side.
