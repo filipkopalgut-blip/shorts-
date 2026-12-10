@@ -8,3 +8,4 @@
 - Dutch Water Line, 1672 - "Why the Dutch Flooded Their Own Country"
 - Leaning Tower of Pisa soil extraction, 1999-2001 - "Why Engineers Dug Under the Leaning Tower"
 - John Snow and the Broad Street pump handle, London 1854 - "Why a Doctor Took the Handle Off a Water Pump"
+- Captain Cook and the sauerkraut at the officers table, HMS Endeavour 1768 - "Why Captain Cook Hid Sauerkraut From His Sailors"

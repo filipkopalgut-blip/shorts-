@@ -99,3 +99,20 @@ Sources: John Snow, "On the Mode of Communication of Cholera" (1855); the Broad 
 
 #shorts #history #london #science #medicine #didyouknow
 ```
+
+---
+
+## 7
+**Title:** Why Captain Cook Hid Sauerkraut From His Sailors
+**Backup titles:** The Cabbage That Saved a Ship · Why Sailors Fought Over Rotten Cabbage · The Trick That Beat Scurvy
+
+```
+In 1768 Captain James Cook served sour, fermented cabbage only at the officers' table, and made sure his crew watched them eat it.
+
+On long voyages, scurvy killed more sailors than storms and cannons combined. Cook loaded barrels of sauerkraut onto HMS Endeavour, but sailors hated anything new and refused to touch it. So he stopped offering it to them. Within a week, the crew was demanding their share, and the officers had to ration it.
+
+Note: sauerkraut holds only modest vitamin C. Cook also took on fresh food wherever he could, and the "no scurvy deaths" claim refers to his voyages.
+Sources: James Cook's journals (1768–1771); Cook's account of the sauerkraut method.
+
+#shorts #history #captaincook #sailing #psychology #didyouknow
+```
