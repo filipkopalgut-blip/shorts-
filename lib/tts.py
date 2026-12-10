@@ -4,6 +4,10 @@ import os
 M=os.environ.get('MODELS', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'models'))+'/'
 k=Kokoro(M+'kokoro.onnx', M+'voices.bin')
 voice=sys.argv[1]; speed=float(sys.argv[2])
+# blend voices: e.g. "am_liam:0.65+am_fenrir:0.35"
+if '+' in voice or ':' in voice:
+    parts=[p.split(':') for p in voice.split('+')]
+    voice=sum(k.get_voice_style(n)*float(w) for n,w in parts)
 lines=[l.strip() for l in open('script.txt') if l.strip()]
 # speak "1854" as words
 say=lambda s: s.replace('1854','eighteen fifty-four')
@@ -42,4 +46,4 @@ audio=np.concatenate(out)
 words[0]['s']=0.0
 sf.write('vo.wav',audio,sr)
 json.dump(words,open('words.json','w'),indent=0)
-print(voice,speed,'dur',round(t,2),'words',len(words),'wps',round(len(words)/t,2))
+print(sys.argv[1],speed,'dur',round(t,2),'words',len(words),'wps',round(len(words)/t,2))
