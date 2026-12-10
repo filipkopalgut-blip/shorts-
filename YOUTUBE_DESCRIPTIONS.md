@@ -184,3 +184,20 @@ Sources: Smithsonian National Postal Museum, "The Bank That Was Mailed"; Utah Hi
 
 #shorts #history #utah #postoffice #loophole #didyouknow
 ```
+
+---
+
+## 12
+**Title:** Why Paris Sent Soldiers to War in Taxis
+**Backup titles:** The Taxi Ride That Saved Paris · Why the Army Paid the Taxi Fare · The Meter That Ran All the Way to the Front
+
+```
+What if your taxi driver took you straight into a war, and kept the meter running? In September 1914, that really happened in Paris.
+
+The German army was closing in on Paris, and French reinforcements had to reach the front on the Marne fast, but there were not enough trains. General Joseph Gallieni, the military governor of Paris, requisitioned the city's taxis. Around 600 cabs, mostly red Renault taxis, drove through the night of 6–7 September in long convoys and carried several thousand soldiers towards the battle. Their military impact was modest, but the message was huge: Paris itself had joined the fight. The Germans were stopped at the First Battle of the Marne. And the drivers? They kept their meters running, and afterwards the army paid the fares.
+
+Note: figures vary by source: roughly 600 taxis and 4,000–6,000 soldiers; the total paid is often quoted at around 70,000 francs. The meter amount shown in the video is illustrative.
+Sources: Musée de l'Armée (Paris); Imperial War Museums, "The Taxis of the Marne"; Encyclopaedia Britannica, "First Battle of the Marne".
+
+#shorts #history #ww1 #paris #taxi #didyouknow
+```
