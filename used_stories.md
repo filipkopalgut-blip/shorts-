@@ -16,3 +16,6 @@
 - Taxis of the Marne, Paris September 1914, meters running, army paid the fares - "Why Paris Sent Soldiers to War in Taxis" (3D)
 - Kami-Shirataki station kept open for one high school girl, Hokkaido, closed March 2016 - "Why a Train Kept Stopping for One Girl" (3D, modern story)
 - American Airlines AAirpass lifetime first-class pass, $250k (1981), revoked 2008 - "Why a Man Flew to London Just for Lunch" (3D, modern story)
+- Laszlo Hanyecz, Bitcoin Pizza Day, 22 May 2010, 10,000 BTC for two pizzas - "Why a Man Paid 10,000 Bitcoin for Two Pizzas" (3D, modern, face v2)
+- Kyle MacDonald, one red paperclip traded to a house in Kipling, Saskatchewan (2005-2006) - "Why a Man Traded a Paperclip for a House" (3D, modern)
+- Sanmay Ved buys google.com for $12 (Sep 2015), $6,006.13 reward doubled for charity - "Why a Man Bought Google.com for 12 Dollars" (3D, modern)

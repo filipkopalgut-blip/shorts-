@@ -235,3 +235,54 @@ Sources: Los Angeles Times / Chicago Tribune, "Unlimited first-class airfare for
 
 #shorts #airline #firstclass #money #crazystory #didyouknow
 ```
+
+---
+
+## 15
+**Title:** Why a Man Paid 10,000 Bitcoin for Two Pizzas
+**Backup titles:** The Most Expensive Pizza Ever · He Bought Pizza With Half a Billion Dollars · Bitcoin Pizza Day Explained
+
+```
+What if you paid for two pizzas with money that would one day be worth more than half a billion dollars? In May 2010, programmer Laszlo Hanyecz did exactly that.
+
+He offered 10,000 bitcoins on an online forum to anyone who would bring him two large pizzas. After four days, a young man in California took the deal, ordered two pizzas from Papa John's and had them delivered to Laszlo's home in Florida. Back then one bitcoin was worth less than a cent, and Laszlo wanted to prove it could work as real money. It became the first famous purchase of real goods with bitcoin, and every 22 May the crypto world celebrates Bitcoin Pizza Day.
+
+Note: the value of 10,000 BTC changes with the price; it has been worth hundreds of millions of dollars and at times more than half a billion. The dollar amounts shown in the video are illustrative.
+Sources: Bitcoin Talk forum thread "Pizza for bitcoins?" (May 2010); Laszlo Hanyecz interviews; coverage of Bitcoin Pizza Day.
+
+#shorts #bitcoin #crypto #pizza #money #didyouknow
+```
+
+---
+
+## 16
+**Title:** Why a Man Traded a Paperclip for a House
+**Backup titles:** From One Red Paperclip to a Home · 14 Trades That Ended in a House · The Paperclip That Became a House
+
+```
+What if you started with one red paperclip and kept trading until you owned a house? In July 2005, Kyle MacDonald from Canada tried it.
+
+He posted a photo of a red paperclip online and asked for something bigger or better. A fish-shaped pen, a doorknob, a camping stove, a generator, a party kit with a neon sign, a snowmobile, a trip, a van, a recording contract, a year of free rent, an afternoon with Alice Cooper, a snow globe and a role in a movie followed. In July 2006, the town of Kipling, Saskatchewan traded him a house for the movie role. Fourteen trades, one year.
+
+Note: the order of trades follows Kyle MacDonald's own account; some trades bundled several items together.
+Sources: Kyle MacDonald, "One Red Paperclip" (book and blog, 2006); news coverage of the Kipling house trade (2006).
+
+#shorts #paperclip #trading #internetstory #crazystory #didyouknow
+```
+
+---
+
+## 17
+**Title:** Why a Man Bought Google.com for 12 Dollars
+**Backup titles:** He Owned Google.com for One Minute · The $12 Glitch That Sold Google.com · Google's Strangest Reward
+
+```
+What if you could buy google.com, the most visited website on Earth, for just $12? In September 2015, Sanmay Ved, a former Google employee, did.
+
+Browsing Google's own domain shop late at night, he typed in google.com and it showed as available. He bought it for $12 and, for about a minute, he owned it and started getting messages meant for Google's web team. He reported it straight away; Google cancelled the order, refunded him, and paid a bug reward of $6,006.13, which reads like "Google" in numbers. When Sanmay asked for the money to go to charity, a foundation that runs free schools in India, Google doubled it.
+
+Note: the domain was owned for roughly one minute before Google Domains cancelled the transaction; figures as reported by Google's security blog and the press.
+Sources: Google Security Blog, Vulnerability Reward Program 2015 year in review (2016); Sanmay Ved's LinkedIn post (2015); news coverage (Business Insider, The Guardian).
+
+#shorts #google #internetstory #bugbounty #wholesome #didyouknow
+```
