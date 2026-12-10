@@ -12,3 +12,4 @@ out/
 lib3d/node_modules/
 **/raw/
 **/prev3d/
+**/tts.log
