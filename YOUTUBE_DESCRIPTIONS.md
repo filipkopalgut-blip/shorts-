@@ -116,3 +116,20 @@ Sources: James Cook's journals (1768–1771); Cook's account of the sauerkraut m
 
 #shorts #history #captaincook #sailing #psychology #didyouknow
 ```
+
+---
+
+## 8
+**Title:** Why an Admiral Shot a Block of Ice
+**Backup titles:** The Ice That Stopped a Bullet · Why Britain Tried to Build a Ship Out of Ice · The Warship Made of Frozen Sawdust
+
+```
+In 1943, in the middle of a top secret war conference, Lord Mountbatten pulled out a pistol and fired at a block of ice. The bullet bounced straight off it.
+
+German submarines were sinking ships in the middle of the Atlantic, beyond the reach of any plane. Britain needed a floating airfield, but steel was scarce. The inventor Geoffrey Pyke proposed building it out of ice mixed with wood pulp. The new material, pykrete, was far tougher than ice and melted very slowly. To prove it, Mountbatten shot a block of plain ice, which shattered, and then a block of pykrete, which sent the bullet ricocheting past the officers. A small prototype was built on Patricia Lake in Canada and lasted through the summer.
+
+Note: the full-size carrier, Project Habakkuk, was never built. Longer-range aircraft and escort carriers closed the Atlantic gap first.
+Sources: Project Habakkuk records; accounts of the Quebec Conference, August 1943; the Patricia Lake prototype, Alberta.
+
+#shorts #history #ww2 #engineering #science #didyouknow
+```

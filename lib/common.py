@@ -141,7 +141,7 @@ def rrect(x, y, w, h, r):
 
 def ellipse(x, y, rx, ry):
     def f(c):
-        c.save(); c.translate(x, y); c.scale(rx, ry); c.arc(0, 0, 1, 0, 2 * PI); c.restore()
+        c.save(); c.translate(x, y); c.scale(max(rx, 0.01), max(ry, 0.01)); c.arc(0, 0, 1, 0, 2 * PI); c.restore()
     return f
 
 def line(ctx, pts, lw, col=INK, cap=cairo.LINE_CAP_ROUND):
