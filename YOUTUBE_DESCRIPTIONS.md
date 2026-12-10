@@ -133,3 +133,20 @@ Sources: Project Habakkuk records; accounts of the Quebec Conference, August 194
 
 #shorts #history #ww2 #engineering #science #didyouknow
 ```
+
+---
+
+## 9
+**Title:** Why a Student Kept a Bear in His College Room
+**Backup titles:** The Bear That Beat the Rulebook · Why Lord Byron Brought a Bear to Cambridge · The Loophole With Fur
+
+```
+In the early 1800s, a student at Trinity College, Cambridge walked through the gates with a tame bear on a chain, and kept it at college.
+
+The student was the young Lord Byron. He loved his dog, but the college rules strictly banned dogs. So Byron read the rules carefully and noticed that they said nothing at all about bears. When the college officials objected, he told them the bear would sit for a fellowship. The rulebook had no answer, so the bear stayed.
+
+Note: accounts vary on the details, such as the exact year (around 1805–1807) and where the bear was housed. Byron's letters joke about the bear and its "fellowship".
+Sources: Lord Byron's letters (1807); Trinity College, Cambridge history; Fiona MacCarthy, "Byron: Life and Legend".
+
+#shorts #history #byron #cambridge #funnyhistory #didyouknow
+```
