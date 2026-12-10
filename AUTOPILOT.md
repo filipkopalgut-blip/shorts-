@@ -1,6 +1,6 @@
 # Autopilot: daily Shorts production for "You See, History"
 
-The owner asked for this (2026-12-10): keep the channel publishing **4 Shorts a day**,
+The owner asked for this (2026-12-10): keep the channel publishing **6 Shorts a day** (owner raised it from 4 to 6 on 2026-12-10, from 11 Dec on),
 create new videos automatically when the queue runs low, upload them via Metricool,
 analyse which videos perform best and keep improving visuals, physics, voice and stories.
 Reply to the owner in Slovak; narration/titles/descriptions in English.
@@ -8,12 +8,12 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
 ## Each run
 
 1. **Queue check.** Metricool `getScheduledPosts` (blogId `8747019`, tz `Europe/Bratislava`)
-   for the next 4 days. Slots per day: 10:00, 13:00, 16:00, 19:00.
-   If 8 or more posts are still pending, skip production (only do step 2) and stop.
+   for the next 4 days. Slots per day: 08:00, 10:00, 13:00, 16:00, 19:00, 21:00.
+   If 12 or more posts are still pending, skip production (only do step 2) and stop.
 2. **Analytics.** Metricool `getAnalyticsDataByMetrics` for YouTube: views, watch time,
    average view %, likes, subs per video. Append a short dated entry to `ANALYTICS.md`:
    top / bottom videos and what to copy or avoid (topic, hook, look, length, voice).
-3. **Pick 4 new stories.** True, verifiable, not in `used_stories.md`. Bias toward
+3. **Pick 6 new stories.** True, verifiable, not in `used_stories.md`. Bias toward
    the themes/hook styles that performed best in `ANALYTICS.md`; try 1 new genre per batch
    (modern/trending stories, science, animals, money, engineering, travel...).
 4. **Make each video** (3D pipeline, see `lib3d/README.md`):
@@ -37,6 +37,8 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
 Every batch must ship at least one **big, visible upgrade** (not a tweak), take the next one from
 the roadmap below, log it in `ANALYTICS.md`, and send the owner a before/after frame comparison
 (same kind of shot, old video vs new) with a one-line explanation in Slovak.
+
+Done so far: v15-17 face v2 + rim light; v18+ depth of field (`export const FX = {dof:true,...}` in scene3d.js) + captions v2 (pop-in, yellow keywords from `hl.txt`, numbers auto).
 
 Roadmap (in order, reorder if analytics suggest otherwise):
 1. Characters: real faces with expressions (mouth moves with narration, blinking, eyebrows), hands, better clothes.

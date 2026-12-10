@@ -11,6 +11,25 @@ renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadow
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
 const cam = new THREE.PerspectiveCamera(35, WD.W / WD.H, 0.1, 400);
 const scenes = V.build(WD);
+// FX (batch v18+): cinematic depth of field + ambient occlusion via post-processing
+const FX = V.FX || null; let composer = null, rp = null, bokeh = null, ao = null;
+if (FX) {
+  const { EffectComposer } = await import('three/addons/postprocessing/EffectComposer.js');
+  const { RenderPass } = await import('three/addons/postprocessing/RenderPass.js');
+  const { BokehPass } = await import('three/addons/postprocessing/BokehPass.js');
+  const { OutputPass } = await import('three/addons/postprocessing/OutputPass.js');
+  const rt = new THREE.WebGLRenderTarget(WD.W, WD.H, { samples: 4, type: THREE.HalfFloatType });
+  composer = new EffectComposer(renderer, rt); composer.setPixelRatio(1); composer.setSize(WD.W, WD.H);
+  rp = new RenderPass(scenes[Object.keys(scenes)[0]], cam); composer.addPass(rp);
+  if (FX.ao) {
+    const { GTAOPass } = await import('three/addons/postprocessing/GTAOPass.js');
+    ao = new GTAOPass(scenes[Object.keys(scenes)[0]], cam, WD.W, WD.H);
+    ao.updateGtaoMaterial({ radius: FX.aoRadius ?? 0.6, distanceExponent: 1, thickness: 1, scale: 1 });
+    ao.blendIntensity = FX.ao === true ? 1 : FX.ao; composer.addPass(ao);
+  }
+  if (FX.dof) { bokeh = new BokehPass(scenes[Object.keys(scenes)[0]], cam, { focus: 8, aperture: FX.aperture ?? 0.0025, maxblur: FX.maxblur ?? 0.009 }); composer.addPass(bokeh); }
+  composer.addPass(new OutputPass());
+}
 window.renderFrame = (t) => {
   const i = WD.shotIndex(V.SHOTS, t);
   const sh = V.SHOTS[i];
@@ -19,7 +38,11 @@ window.renderFrame = (t) => {
   sc.userData.update.forEach(f => f(t, sh));
   WD.applyCam(cam, sh, (t - sh.t) / Math.max(0.1, t1 - sh.t), t);
   renderer.toneMappingExposure = sc.userData.exp;
-  renderer.render(sc, cam);
+  if (composer) {
+    rp.scene = sc; if (ao) ao.scene = sc;
+    if (bokeh) { bokeh.scene = sc; bokeh.uniforms.focus.value = sh.focus ?? cam.userData.focus; bokeh.uniforms.aperture.value = sh.aperture ?? FX.aperture ?? 0.0025; }
+    composer.render();
+  } else renderer.render(sc, cam);
   return i;
 };
 window.ready = true;

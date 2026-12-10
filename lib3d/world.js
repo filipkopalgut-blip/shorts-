@@ -395,6 +395,7 @@ export function applyCam(cam, shot, u, t) {
   const p = a.p.map((v, i) => lerp(v, b.p[i], k)); const l = a.l.map((v, i) => lerp(v, b.l[i], k));
   const hx = Math.sin(t * 0.9) * 0.025, hy = Math.sin(t * 1.3 + 1) * 0.02;   // handheld drift
   cam.position.set(p[0] + hx, p[1] + hy, p[2]); cam.lookAt(l[0], l[1], l[2]);
+  cam.userData.focus = Math.hypot(p[0] - l[0], p[1] - l[1], p[2] - l[2]);
   cam.fov = lerp(a.fov || 35, b.fov || a.fov || 35, k); cam.updateProjectionMatrix();
 }
 
