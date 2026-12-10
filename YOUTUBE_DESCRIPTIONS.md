@@ -150,3 +150,20 @@ Sources: Lord Byron's letters (1807); Trinity College, Cambridge history; Fiona 
 
 #shorts #history #byron #cambridge #funnyhistory #didyouknow
 ```
+
+---
+
+## 10
+**Title:** Why Finland Painted Its Reindeer
+**Backup titles:** The Antlers That Glow in the Dark · Why Herders Sprayed Paint on Reindeer · The Paint That Saved Thousands of Reindeer
+
+```
+In 2014, reindeer herders in Finland began spraying their reindeer's antlers with a strange silvery paint that you could barely see in daylight.
+
+In Lapland the winter sun barely rises, and reindeer love roads: salt, flat ground, easy walking. At night their brown fur disappears completely, and drivers often see them far too late. Every year several thousand reindeer were hit by cars in Finland. Fences were too expensive and warning signs were ignored. So the herders tried something simple: reflective paint, the same kind used on road signs and safety vests. In the dark, the moment headlights touch it, the antlers light up like glowing crowns.
+
+Note: this was a trial run by the Finnish Reindeer Herders' Association; the paint was also tested on fur. Estimates of yearly road deaths vary, roughly 3,000 to 5,000.
+Sources: Finnish Reindeer Herders' Association (Paliskuntain yhdistys), 2014; news coverage of the reflective antler trial.
+
+#shorts #finland #reindeer #lapland #science #didyouknow
+```
