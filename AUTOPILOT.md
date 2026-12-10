@@ -48,3 +48,11 @@ Roadmap (in order, reorder if analytics suggest otherwise):
 7. Text/graphics: animated keyword pop-ups, maps with animated routes, counters, icons.
 8. Story: stronger hooks, faster cuts in the first 3 s, cliffhanger before "You see".
 Raise the bar every time: each new batch must look better than the previous one side by side.
+
+## Goal and format switch (owner, 2026-12-10)
+Target: **15,000 views in total on the channel's Shorts by Wednesday 16 Dec 2026** (evening).
+Track progress toward it in every `ANALYTICS.md` entry.
+If the target is missed, switch the format completely from the next batch on: no history;
+either modern/present-day true stories, or hypothetical "What if you..." scenario videos
+(the genre Rick's Clips works in; use our own stories, look and characters, do not copy theirs).
+Pick between them from analytics (modern videos 13/14 vs history) and tell the owner which one and why.
