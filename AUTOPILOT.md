@@ -19,7 +19,8 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
 4. **Make each video** (3D pipeline, see `lib3d/README.md`):
    - Rick's Clips spec: "What if you..." hook in the first 3 s, "You see" pivot,
      payoff on the last word, 55-66 s, 190-245 words, one-word captions.
-   - Voice: `python3 ../../lib/tts.py "am_liam:0.65+am_fenrir:0.35" 1.15`.
+   - Voice (from v22 on, user-approved): `python3 ../../lib/tts.py "am_liam:0.65+am_fenrir:0.35" 1.22 energy`
+     (our same voice, a bit faster/brighter/punchier). Keep this voice; do not imitate other creators.
    - Rich detailed colourful scenes, characters close-up; check preview montages
      (`node lib3d/render.js videos/vN 3 t1 t2 ...`) for blocking/facing before full render.
    - `OUT=out WORKERS=3 ./lib3d/make3d.sh videos/vN "N - Title"`.

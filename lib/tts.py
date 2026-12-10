@@ -45,5 +45,14 @@ for li,l in enumerate(lines):
 audio=np.concatenate(out)
 words[0]['s']=0.0
 sf.write('vo.wav',audio,sr)
+# optional "energy" pass: a touch brighter, slightly higher, tighter dynamics (timing unchanged)
+if len(sys.argv)>3 and sys.argv[3]=='energy':
+    import subprocess
+    subprocess.run(['ffmpeg','-v','error','-y','-i','vo.wav','-af',
+        'rubberband=pitch=1.045:formant=preserved,equalizer=f=200:t=q:w=1:g=-2,'
+        'equalizer=f=2800:t=q:w=1.2:g=3.5,equalizer=f=7000:t=q:w=1:g=1.5,'
+        'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2',
+        '-ar',str(sr),'vo_e.wav'],check=True)
+    os.replace('vo_e.wav','vo.wav')
 json.dump(words,open('words.json','w'),indent=0)
 print(sys.argv[1],speed,'dur',round(t,2),'words',len(words),'wps',round(len(words)/t,2))
