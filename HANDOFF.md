@@ -33,6 +33,8 @@ Read this first, then `AUTOPILOT.md` (daily routine), `lib3d/README.md` (3D pipe
   The owner can send a screenshot of the YouTube app instead.
 
 ## 3. Schedule
+**2026-12-11 23:00 (owner): 2 Shorts/day only, 19:00 and 22:00 Bratislava, no music.** Sat 12.12: 19:00 Finland (id 464629380); 22:00 free. The 7/day notes below are superseded.
+
 **2026-12-11 16:10 update (owner):** 7 Shorts/day, only 16:00-22:00 (slots 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00); never in the morning.
 Saturday 12.12 was moved accordingly: 16:00 Finland reindeer (id 464059105), 17:00 Eiffel (464059118), 18:00 Headless chicken (464059133), 19:00 Emu War (464059150); free: 20:00, 21:00, 22:00.
 London Bridge (old quality) is a Metricool DRAFT (id 463781448, Sat 08:00) and must not publish; the new-quality London Bridge waits for the owner's approval.
