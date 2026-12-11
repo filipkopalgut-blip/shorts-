@@ -70,8 +70,8 @@ Saturday 12.12:
 | 13:00 | 25 Headless chicken Mike | scheduled (id 463777251) |
 | 14:30 | 26 Emu War | scheduled (id 463810703) |
 | 16:00 | 28 Hachiko | DUPLICATE turned into private draft (id 464398505), do not publish - Hachiko NM went out Fri 20:40 |
-| - | 30 Inventor buried in chip can | rendering NO-MUSIC (main session), not scheduled until owner OKs |
-| - | 31 Dancing plague 1518 | rendering NO-MUSIC (main session), not scheduled until owner OKs |
+| - | 30 Inventor buried in chip can | rendered NO-MUSIC (out/), not scheduled until owner OKs |
+| - | 31 Dancing plague 1518 | rendered NO-MUSIC (out/), not scheduled until owner OKs |
 
 All scenes (`videos/v22`-`v31`: script.txt, scene3d.js, video.py, hl.txt) are committed and preview-checked.
 Exact titles for `make3d.sh` (= file names in `out/`):
