@@ -593,3 +593,94 @@ export function coinPile(scene, { n = 1500, r = 0.3, radius = 6, height = 5, cx 
   scene.add(im); im.grow = (u) => { im.position.y = -height * 1.15 * (1 - clamp(u)); };
   return im;
 }
+
+// ---------------- batch 22-31 helpers ----------------
+export function sign(txt, w, h, bg = '#ffd23f', fg = '#1a1a2a', { font = 'bold 140px DejaVu Sans', border = fg, cw = 1024, ch = 300 } = {}) {
+  return textPlane(Array.isArray(txt) ? txt : [txt], w, h, { bg, fg, font, border, w: cw, h: ch });
+}
+// show object between t0 and t1 with a pop-in scale
+export function pop(o, t, t0, t1 = 1e9, d = 0.25, s = 1) { o.visible = t > t0 && t < t1; if (o.visible) o.scale.setScalar(s * (0.25 + 0.75 * ease(t, t0, d)) * (1 + 0.12 * Math.sin(clamp((t - t0) / d) * Math.PI))); }
+export function bush(r = 0.8, color = '#2f8a3f', seed = 1) {
+  const g = new THREE.Group(); const R = rnd(seed);
+  for (let k = 0; k < 5; k++) g.add(at(sph(r * (0.5 + R() * 0.4), k % 2 ? color : shade(color, 1.2), { seg: 12, rough: 0.8 }), (R() - 0.5) * r * 1.4, r * 0.4 + R() * r * 0.3, (R() - 0.5) * r * 1.2));
+  return g;
+}
+export function fern(seed = 1, color = '#3fa04a') {
+  const g = new THREE.Group(); const R = rnd(seed);
+  for (let k = 0; k < 7; k++) { const l = mesh(new THREE.SphereGeometry(1, 10, 6), mat(k % 2 ? color : shade(color, 0.8), { rough: 0.7 })); l.scale.set(0.9, 0.05, 0.22); const p = new THREE.Group(); p.rotation.y = k * 0.9 + R(); l.position.set(0.8, 0.45, 0); l.rotation.z = 0.5; p.add(l); g.add(p); }
+  return g;
+}
+// dense jungle ring around (cx,cz): palms, bushes, ferns, leaving the centre clear
+export function jungle(scene, { cx = 0, cz = 0, r0 = 5, r1 = 22, n = 40, seed = 7, back = true } = {}) {
+  const R = rnd(seed); const g = new THREE.Group();
+  for (let k = 0; k < n; k++) {
+    const a = back ? Math.PI * (0.05 + R() * 0.9) + Math.PI : R() * Math.PI * 2; const r = r0 + R() * (r1 - r0);
+    const x = cx + Math.cos(a) * r, z = cz + Math.sin(a) * r;
+    const kind = k % 3; const o = kind === 0 ? palm(5 + R() * 4, k) : kind === 1 ? bush(0.8 + R() * 0.8, '#2f8a3f', k) : tree(3 + R() * 2, '#2f7a3a');
+    at(o, x, 0, z, 0, R() * 6); g.add(o);
+  }
+  for (let k = 0; k < n; k++) { const a = R() * Math.PI * 2, r = r0 * 0.6 + R() * r1 * 0.6; const f = fern(k); at(f, cx + Math.cos(a) * r, 0, cz + Math.sin(a) * r, 0, R() * 6, 0, 0.8 + R() * 0.6); g.add(f); }
+  scene.add(g); return g;
+}
+export function rifle() {
+  const g = new THREE.Group();
+  g.add(at(box(0.08, 0.12, 1.1, '#6a4424'), 0, 0, 0)); g.add(at(cyl(0.025, 0.025, 0.7, '#2a2a2e', { metal: 0.8 }), 0, 0.05, 0.8, Math.PI / 2)); g.add(at(box(0.07, 0.18, 0.3, '#5a3a20'), 0, -0.08, -0.55));
+  return g;
+}
+export function sword(blade = '#d8dce4') {
+  const g = new THREE.Group();
+  g.add(at(box(0.05, 1.1, 0.012, blade, { metal: 0.95, rough: 0.15 }), 0, 0.75, 0)); g.add(at(box(0.18, 0.04, 0.1, '#d8a838', { metal: 0.8 }), 0, 0.2, 0)); g.add(at(cyl(0.03, 0.03, 0.3, '#2a1a10'), 0, 0.04, 0));
+  return g;
+}
+// small propeller plane, nose toward +x
+export function plane(color = '#c8ccd4', accent = '#e0303c') {
+  const g = new THREE.Group();
+  g.add(at(cyl(0.45, 0.3, 4.2, color, { metal: 0.5, rough: 0.35 }), 0, 0, 0, 0, 0, Math.PI / 2));
+  g.add(at(box(1.2, 0.08, 6.4, color, { metal: 0.5, rough: 0.35 }), 0.3, 0, 0)); g.add(at(box(0.7, 0.9, 0.08, accent), -1.9, 0.45, 0)); g.add(at(box(0.6, 0.06, 2.0, color), -1.9, 0.05, 0));
+  for (const s of [-1, 1]) g.add(at(box(1.21, 0.09, 0.5, accent), 0.3, 0, s * 2.9));
+  const prop = new THREE.Group(); prop.add(box(0.05, 1.5, 0.12, '#2a2a2a')); prop.position.x = 2.15; g.add(prop); g.userData.prop = prop;
+  g.add(at(box(0.7, 0.35, 0.6, '#8ad0ff', { metal: 0.5, rough: 0.1 }), 0.9, 0.35, 0));
+  return g;
+}
+// sheet of paper with lines of text drawn on it
+export function paper(lines, w = 0.6, h = 0.8, { bg = '#f8f2e0', fg = '#1a1a2a', font = 'bold 70px DejaVu Serif' } = {}) {
+  return textPlane(lines, w, h, { bg, fg, font, border: '#c8b890', w: 400, h: Math.round(400 * h / w) });
+}
+// year/number counter on a board: returns mesh with .set(text)
+export function counter(w = 2.4, h = 1.1, { bg = '#1a1a2a', fg = '#ffd23f', font = 'bold 200px DejaVu Sans', cw = 600 } = {}) {
+  const dt = dynTex(cw, Math.round(cw * h / w)); const m = mesh(new THREE.PlaneGeometry(w, h), screenMat(dt, 0.7), { cast: false });
+  m.set = (txt, sub = null) => dt.draw((x, W_, H_) => { x.fillStyle = bg; x.fillRect(0, 0, W_, H_); x.strokeStyle = fg; x.lineWidth = 14; x.strokeRect(8, 8, W_ - 16, H_ - 16); x.fillStyle = fg; x.textAlign = 'center'; x.textBaseline = 'middle'; fitText(x, txt, W_ * 0.86, parseInt(font.match(/\d+/)[0]), font.includes('Serif') ? 'DejaVu Serif' : 'DejaVu Sans'); x.fillText(txt, W_ / 2, sub ? H_ * 0.42 : H_ / 2); if (sub) { x.font = 'bold ' + Math.round(H_ * 0.16) + 'px DejaVu Sans'; x.fillText(sub, W_ / 2, H_ * 0.8); } }, txt + '|' + sub);
+  return m;
+}
+// cartoon bear: .stand(u 0=all fours..1=upright), .arm(i, raise 0..1), .mood('happy'|'shock'|...), .chew(t)
+export function bear(color = '#8a5a34', size = 1) {
+  const root = new THREE.Group(); const g = new THREE.Group(); root.add(g); g.scale.setScalar(size);
+  const fur = mat(color, { rough: 0.85 }), light = mat(shade(color, 1.45), { rough: 0.8 }), dark = mat('#1a1210', { rough: 0.4 });
+  const hips = new THREE.Group(); hips.position.y = 0.75; g.add(hips);
+  const body = mesh(new THREE.SphereGeometry(0.75, 32, 20), fur); body.scale.set(1, 1.15, 0.9); body.position.y = 0.6; hips.add(body);
+  const belly = mesh(new THREE.SphereGeometry(0.55, 24, 16), light); belly.scale.set(1, 1.2, 0.6); belly.position.set(0, 0.5, 0.42); hips.add(belly);
+  const neck = new THREE.Group(); neck.position.y = 1.35; hips.add(neck);
+  const head = mesh(new THREE.SphereGeometry(0.55, 32, 20), fur); head.position.y = 0.42; neck.add(head);
+  for (const sx of [-1, 1]) { neck.add(at(mesh(new THREE.SphereGeometry(0.18, 16, 12), fur), sx * 0.38, 0.88, -0.05)); neck.add(at(mesh(new THREE.SphereGeometry(0.1, 12, 8), light), sx * 0.38, 0.88, 0.05)); }
+  const snout = mesh(new THREE.SphereGeometry(0.26, 20, 14), light); snout.scale.set(1.1, 0.8, 1); snout.position.set(0, 0.3, 0.45); neck.add(snout);
+  neck.add(at(mesh(new THREE.SphereGeometry(0.09, 12, 8), dark), 0, 0.4, 0.69, 0, 0, 0, [1.3, 0.9, 0.8]));
+  const eyes = []; for (const sx of [-1, 1]) { const e = mesh(new THREE.SphereGeometry(0.075, 12, 10), dark); e.position.set(sx * 0.2, 0.58, 0.47); neck.add(e); eyes.push(e); const hl = sph(0.022, '#ffffff', { seg: 8 }); hl.position.set(sx * 0.2 + 0.025, 0.61, 0.54); neck.add(hl); }
+  const mouth = mesh(new THREE.SphereGeometry(0.1, 12, 8), mat('#5a1a1a')); mouth.scale.set(1.2, 0.5, 0.5); mouth.position.set(0, 0.14, 0.6); neck.add(mouth);
+  const arms = []; for (const sx of [-1, 1]) { const sh = new THREE.Group(); sh.position.set(sx * 0.55, 1.05, 0.1); hips.add(sh); const a = mesh(new THREE.CapsuleGeometry(0.17, 0.55, 6, 12), fur); a.position.y = -0.38; sh.add(a); const paw = mesh(new THREE.SphereGeometry(0.2, 14, 10), fur); paw.position.y = -0.75; sh.add(paw); sh.userData.paw = paw; arms.push(sh); }
+  const legs = []; for (const sx of [-1, 1]) { const l = new THREE.Group(); l.position.set(sx * 0.35, 0.75, 0); g.add(l); const m_ = mesh(new THREE.CapsuleGeometry(0.2, 0.45, 6, 12), fur); m_.position.y = -0.4; l.add(m_); const f = mesh(new THREE.SphereGeometry(0.22, 14, 10), fur); f.scale.set(1, 0.6, 1.4); f.position.set(0, -0.7, 0.1); l.add(f); legs.push(l); }
+  const B = { root, g, hips, neck, arms, legs, mouth, eyes, _stand: 1 };
+  B.stand = (u) => { B._stand = u; hips.rotation.x = (1 - u) * 1.25; hips.position.y = 0.75 - (1 - u) * 0.12; neck.rotation.x = -(1 - u) * 1.1; arms.forEach((a) => (a.rotation.x = -(1 - u) * 0.3)); };
+  B.arm = (i, r, spread = 0) => { arms[i].rotation.x = -r * 2.6 - (1 - B._stand) * 0.3; arms[i].rotation.z = (i === 0 ? -1 : 1) * spread; };
+  B.mood = (m) => { mouth.scale.set(1.2, m === 'shock' || m === 'laugh' ? 1.4 : 0.5, 0.5); eyes.forEach((e) => e.scale.setScalar(m === 'shock' ? 1.3 : 1)); };
+  B.walk = (t, amp = 0.5) => { legs[0].rotation.x = Math.sin(t) * amp; legs[1].rotation.x = -Math.sin(t) * amp; };
+  B.pawPos = (i) => { const v = new THREE.Vector3(); arms[i].userData.paw.getWorldPosition(v); return v; };
+  B.stand(1); return B;
+}
+// army truck (nose +x)
+export function truck(color = '#5a6a3a') {
+  const g = new THREE.Group();
+  g.add(at(box(2.2, 1.6, 2.0, color, { rough: 0.6 }), 1.6, 1.4, 0)); g.add(at(box(0.05, 0.7, 1.6, '#9ad0f0', { emissive: '#3a6a90', ei: 0.2 }), 2.72, 1.75, 0));
+  g.add(at(box(3.6, 0.3, 2.1, shade(color, 0.8)), -1.2, 0.9, 0)); g.add(at(box(3.6, 0.9, 2.05, '#8a8a5a', { rough: 0.9 }), -1.2, 1.5, 0)); g.add(at(cyl(1.02, 1.02, 3.6, '#8a8a5a', { rough: 0.9, seg: 24 }), -1.2, 1.9, 0, 0, 0, Math.PI / 2, [0.55, 1, 1]));
+  for (const x of [-2.2, -0.6, 1.8]) for (const z of [-1, 1]) g.add(at(cyl(0.45, 0.45, 0.35, '#1a1a1e', { seg: 18 }), x, 0.45, z * 1.0, Math.PI / 2));
+  return g;
+}
