@@ -10,3 +10,19 @@
 - Owner raised the target to 6 Shorts/day from 11 Dec.
 - Upgrade this batch (v18-21): depth of field + captions v2 (pop-in, yellow keywords); renderer 3x faster (browser per worker).
 - Goal check: 15,000 views by Wed 16 Dec. No data yet.
+
+## 2026-12-11 08:25 (user screenshot of the channel, YouTube app)
+| Video | Published | Views |
+|---|---|---|
+| Penny That Keeps Big Ben on Time | 9.12 20:19 | 1,300 |
+| Captain Cook Hid Sauerkraut | 10.12 17:34 | 1,200 |
+| Admiral Shot a Block of Ice | 10.12 17:54 | 1,200 |
+| Student Kept a Bear in His College Room | 10.12 | 947 |
+| Bent Spring That Built Skyscrapers | 9.12 19:00 | 387 |
+| Navy Painted Warships Like Zebras | 9.12 23:00 | 98 |
+| Dutch Flooded Their Own Country | 9.12 23:00 | 9 |
+| France Sent a Sheep Into the Sky | 9.12 23:00 | 3 |
+| Hotel That Climbed Out of the Mud | 9.12 23:00 | 2 |
+| Bitcoin pizzas (first 3D + new voice) | 11.12 08:00 | 2 (25 min old) |
+Total about 5,150. Lessons: the 4 videos published within one minute at 23:00 flopped; space uploads
+at least ~45-60 min apart. Winners are "Why a person did a strange thing" stories with a clear odd act.
