@@ -354,3 +354,172 @@ Sources: Guinness World Records; obituaries of Michel Lotito (2007, e.g. The Gua
 
 #shorts #weird #worldrecord #airplane #crazystory #didyouknow
 ```
+
+---
+
+## 22
+**Title:** Why a Man Declared Himself Emperor of the USA
+**Backup titles:** Emperor Norton I · The City That Played Along · He Crowned Himself Emperor
+
+```
+What if you simply declared yourself Emperor of the United States? In September 1859, San Francisco businessman Joshua Norton did.
+
+Norton had lost his fortune trying to corner the city's rice market. Broke, he sent a proclamation to the San Francisco Bulletin naming himself "Norton I, Emperor of these United States", and the paper printed it. The city played along: he wore a blue uniform with gold epaulettes and a plumed hat, inspected streets and police, issued his own bonds that many businesses accepted, ordered Congress dissolved, and decreed a bridge across the bay to Oakland. About 10,000 people came to his funeral in 1880. The San Francisco–Oakland Bay Bridge opened in 1936.
+
+Note: the bridge was not built because of his decree; the timeline is the twist.
+Sources: San Francisco Bulletin (1859); William Drury, "Norton I, Emperor of the United States"; The Emperor Norton Trust.
+
+#shorts #history #sanfrancisco #weirdhistory #emperor #didyouknow
+```
+
+---
+
+## 23
+**Title:** Why a Man Sold the Eiffel Tower Twice
+**Backup titles:** The Con Man Who Sold the Eiffel Tower · Victor Lustig's Greatest Con · He Sold a Tower He Didn't Own
+
+```
+What if you sold the Eiffel Tower, a tower you did not own, and then came back and tried to sell it again? In 1925, con man Victor Lustig did.
+
+After reading that the tower was rusting and expensive to maintain, he posed as a government official, sent forged letters to scrap-metal dealers and met them in a fancy Paris hotel. He told them the city would tear the tower down and sell its roughly 7,000 tons of iron, and gave them a private tour. Dealer André Poisson paid for the "deal" and a bribe; Lustig fled to Austria. Poisson was too embarrassed to report it, so Lustig returned and tried again with new dealers, but this time one went to the police and Lustig escaped.
+
+Note: details come largely from later accounts and are hard to verify fully.
+Sources: Jeff Maysh, "Handsome Devil" (2016); US Secret Service history pages; James F. Johnson & Floyd Miller, "The Man Who Sold the Eiffel Tower" (1961).
+
+#shorts #history #conman #paris #eiffeltower #didyouknow
+```
+
+---
+
+## 24
+**Title:** Why a Man Bought London Bridge
+**Backup titles:** London Bridge Is in Arizona · He Moved a Bridge to the Desert · The Bridge That Crossed an Ocean
+
+```
+What if you bought London Bridge and moved it to the Arizona desert? In 1968, American businessman Robert P. McCulloch did.
+
+The 1831 London Bridge was sinking under modern traffic, so the City of London put it up for sale. McCulloch had founded Lake Havasu City and needed an attraction. He paid about $2.46 million. The bridge's facing stones were taken apart, numbered, shipped via the Panama Canal and trucked to Arizona, where it was rebuilt over dry land; a canal was then dug beneath it. It opened in 1971 and is now one of Arizona's top tourist attractions.
+
+Note: the popular story that he thought he was buying Tower Bridge is a myth.
+Sources: Lake Havasu City Convention & Visitors Bureau; Travis Elborough, "London Bridge in America" (2013); news coverage 1968–1971.
+
+#shorts #history #londonbridge #arizona #weirdhistory #didyouknow
+```
+
+---
+
+## 25
+**Title:** Why a Chicken Lived Without a Head
+**Backup titles:** Mike the Headless Chicken · The Chicken That Refused to Die · 18 Months Without a Head
+
+```
+What if your dinner refused to die and became famous instead? In September 1945, farmer Lloyd Olsen of Fruita, Colorado, tried to prepare a chicken for supper.
+
+The axe missed the jugular vein and left most of the brain stem and one ear. The chicken got up and walked away. Olsen fed "Mike" with an eye dropper, scientists at the University of Utah confirmed it was real (a blood clot had prevented him bleeding out), and Mike toured the country; people paid 25 cents to see him and Time and Life wrote about him. He lived about 18 months. Fruita still holds the Mike the Headless Chicken Festival.
+
+Note: no animals were harmed in making this cartoon; earnings figures are as reported in later accounts.
+Sources: Mike the Headless Chicken Festival (Fruita, CO); Life magazine (1945); Smithsonian Magazine.
+
+#shorts #history #weird #chicken #colorado #didyouknow
+```
+
+---
+
+## 26
+**Title:** Why Australia Lost a War Against Birds
+**Backup titles:** The Great Emu War · Emus 1, Army 0 · The Army That Lost to Birds
+
+```
+What if your country sent its army to fight birds, and the birds won? In late 1932, it happened in Western Australia.
+
+After World War I, many veterans were given farmland to grow wheat. Then about 20,000 emus arrived, trampling fields and eating crops. The government sent Major G.P.W. Meredith with two soldiers, two Lewis guns and 10,000 rounds. The emus scattered into small groups, ran at up to 50 km/h, and a truck-mounted gun couldn't aim on bumpy ground. The army withdrew, returned, and withdrew again, having fired nearly 10,000 rounds, and newspapers joked that Australia had lost the "Emu War".
+
+Note: kill counts vary by source; the cartoon shows no harm to the birds.
+Sources: National Archives of Australia; Murray Johnson, "Feathered foes" (Journal of Australian Studies, 2006); contemporary newspaper reports via Trove.
+
+#shorts #history #emuwar #australia #weirdhistory #didyouknow
+```
+
+---
+
+## 27
+**Title:** Why a Soldier Kept Fighting for 29 Years
+**Backup titles:** The Soldier Who Never Surrendered · Hiroo Onoda's 29-Year War · He Didn't Know the War Was Over
+
+```
+What if you kept fighting a war for 29 years after it ended? In 1944, Japanese officer Hiroo Onoda was sent to Lubang Island in the Philippines with orders never to surrender.
+
+The war ended in 1945, but Onoda believed the leaflets, newspapers and family letters left for him were enemy tricks. He hid in the jungle for decades. In 1974, a young traveller, Norio Suzuki, found him, but Onoda would only obey an order from his commander. Japan flew his former commander, Major Yoshimi Taniguchi, to the island to relieve him of duty, and Onoda finally surrendered his sword.
+
+Note: during those years his group also clashed with local people, a painful part of the story for Lubang.
+Sources: Hiroo Onoda, "No Surrender: My Thirty-Year War" (1974); The New York Times obituary (2014); BBC News.
+
+#shorts #history #ww2 #japan #philippines #didyouknow
+```
+
+---
+
+## 28
+**Title:** Why a Dog Waited at a Station for 10 Years
+**Backup titles:** Hachiko, the Most Loyal Dog · The Dog Who Never Stopped Waiting · Shibuya's Famous Dog
+
+```
+What if your best friend went to work one morning and never came home, and you waited for almost ten years? In 1924, Tokyo professor Hidesaburō Ueno adopted an Akita puppy named Hachikō.
+
+Hachikō walked with him to Shibuya Station and met his train every evening. In May 1925 the professor died suddenly at work. Hachikō kept returning to the station every evening when the train was due, for about nine years and nine months. A 1932 newspaper article made him famous across Japan, and people came to visit and feed him. He died in March 1935. A bronze statue of Hachikō stands outside Shibuya Station.
+
+Sources: Asahi Shimbun article (1932); Shibuya City; University of Tokyo (Faculty of Agriculture) Hachikō and Ueno statue (2015).
+
+#shorts #history #hachiko #dog #japan #didyouknow
+```
+
+---
+
+## 29
+**Title:** Why a Bear Joined the Army
+**Backup titles:** Wojtek the Soldier Bear · Private Wojtek · The Bear Who Carried Shells
+
+```
+What if a bear joined the army, got a rank, and carried ammunition into battle? In 1942, Polish soldiers in Iran adopted a brown bear cub named Wojtek.
+
+He drank from a bottle, wrestled with the men, saluted, and enjoyed beer and (eating) cigarettes. To get him onto a ship to Italy he was officially enlisted in the 22nd Artillery Supply Company of the Polish II Corps, with a name, rank and number. At Monte Cassino in 1944, soldiers said he carried crates of artillery shells, and the unit adopted a badge of a bear carrying a shell. After the war Wojtek lived at Edinburgh Zoo until 1963.
+
+Note: the Monte Cassino episode comes from veterans' accounts.
+Sources: Aileen Orr, "Wojtek the Bear: Polish War Hero" (2010); Wojtek Memorial Trust; Imperial War Museums.
+
+#shorts #history #ww2 #bear #poland #didyouknow
+```
+
+---
+
+## 30
+**Title:** Why an Inventor Was Buried in a Chip Can
+**Backup titles:** The Man Buried in a Pringles Can · His Last Wish Was a Chip Can · Inventor Rests Inside His Invention
+
+```
+What if you invented something so successful that you asked to be buried inside it? Chemist Fredric J. Baur did.
+
+Working at Procter & Gamble in the 1960s, he helped solve the problem of greasy, broken, stale chips in bags: uniform saddle-shaped chips made from dough that stack neatly, packed in a tall tube with a foil seal and lid, which became Pringles. Baur was so proud of the can that he asked for his ashes to be buried in one. When he died in 2008 at 89, his children kept the promise, stopping at a drugstore on the way to the funeral and choosing an original-flavor can.
+
+Note: this video is not affiliated with or sponsored by any brand; the can in the cartoon is generic.
+Sources: Time magazine (2008); The Guardian (2008); Associated Press obituary.
+
+#shorts #history #inventor #food #weirdhistory #didyouknow
+```
+
+---
+
+## 31
+**Title:** Why a Whole City Could Not Stop Dancing
+**Backup titles:** The Dancing Plague of 1518 · Strasbourg's Deadly Dance · They Danced for Weeks
+
+```
+What if you started dancing in the street and couldn't stop for days? In July 1518, in Strasbourg, a woman named Frau Troffea began to dance.
+
+Within days dozens joined her, and city records describe hundreds of dancers within a month. Physicians blamed "hot blood" and prescribed more dancing, so the city cleared guild halls and a grain market, built a stage, and hired musicians and strong men to keep dancers on their feet. It made things worse. Eventually public music and dancing were banned and the dancers were taken to a shrine of St. Vitus in the mountains. Nobody knows for sure why it happened; theories include mass psychogenic illness.
+
+Note: numbers and deaths vary between sources.
+Sources: John Waller, "A Time to Dance, a Time to Die" (2008); Strasbourg city records; The Lancet (Waller, 2009).
+
+#shorts #history #medieval #strasbourg #mystery #didyouknow
+```
