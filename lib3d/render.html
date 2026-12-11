@@ -1,16 +1,24 @@
 <html><body style="margin:0;background:#000"><canvas id="c"></canvas>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 <script type="module">
-import * as WD from './world.js';
-const { THREE } = WD;
 const params = new URLSearchParams(location.search);
 const V = await import(params.get('video'));
+const WD = V.V3 ? await import('./world3.js') : await import('./world.js');
+const { THREE } = WD;
 const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(WD.W, WD.H); renderer.setPixelRatio(1);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
-const cam = new THREE.PerspectiveCamera(35, WD.W / WD.H, 0.1, 400);
+const cam = new THREE.PerspectiveCamera(35, WD.W / WD.H, 0.1, V.V3 ? 2500 : 400);
 const scenes = V.build(WD);
+// v3: image-based lighting from each scene's physical sky
+if (V.V3) {
+  const pm = new THREE.PMREMGenerator(renderer);
+  for (const sc of Object.values(scenes)) if (sc.userData.v3 && !sc.environment) {
+    const tmp = new THREE.Scene(); const sk = sc.userData.sky.clone(); tmp.add(sk);
+    sc.environment = pm.fromScene(tmp, 0, 0.1, 5000).texture;
+  }
+}
 // FX (batch v18+): cinematic depth of field + ambient occlusion via post-processing
 const FX = V.FX || null; let composer = null, rp = null, bokeh = null, ao = null;
 if (FX) {
@@ -27,6 +35,10 @@ if (FX) {
     ao.updateGtaoMaterial({ radius: FX.aoRadius ?? 0.6, distanceExponent: 1, thickness: 1, scale: 1 });
     ao.blendIntensity = FX.ao === true ? 1 : FX.ao; composer.addPass(ao);
   }
+  if (FX.bloom) {
+    const { UnrealBloomPass } = await import('three/addons/postprocessing/UnrealBloomPass.js');
+    composer.addPass(new UnrealBloomPass(new THREE.Vector2(WD.W / 2, WD.H / 2), FX.bloom, 0.5, FX.bloomThresh ?? 0.9));
+  }
   if (FX.dof) { bokeh = new BokehPass(scenes[Object.keys(scenes)[0]], cam, { focus: 8, aperture: FX.aperture ?? 0.0025, maxblur: FX.maxblur ?? 0.009 }); composer.addPass(bokeh); }
   composer.addPass(new OutputPass());
 }
@@ -37,6 +49,7 @@ window.renderFrame = (t) => {
   const sc = scenes[sh.s];
   sc.userData.update.forEach(f => f(t, sh));
   WD.applyCam(cam, sh, (t - sh.t) / Math.max(0.1, t1 - sh.t), t);
+  if (sc.userData.follow) { const l = (sh.to && sh.from) ? sh.from.l.map((v, k) => v + (sh.to.l[k] - v) * WD.smooth((t - sh.t) / Math.max(0.1, t1 - sh.t))) : sh.from.l; sc.userData.follow(new THREE.Vector3(...l), cam); }
   renderer.toneMappingExposure = sc.userData.exp;
   if (composer) {
     rp.scene = sc; if (ao) ao.scene = sc;
