@@ -54,7 +54,7 @@ Friday 11.12 (all in Metricool already):
 Saturday 12.12:
 | Time | Video | Status |
 |---|---|---|
-| 08:00 | 24 London Bridge | **rendering**: schedule when out/24 exists |
+| 08:00 | 24 London Bridge | scheduled (id 463630128) |
 | 10:00 | 10 Finland reindeer | scheduled (id 463511067) |
 | 11:30 | 23 Eiffel Tower sold twice | to render + schedule |
 | 13:00 | 25 Headless chicken Mike | to render + schedule |
