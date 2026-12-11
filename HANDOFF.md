@@ -57,7 +57,7 @@ Saturday 12.12:
 | 08:00 | 24 London Bridge | scheduled (id 463630128) |
 | 10:00 | 10 Finland reindeer | scheduled (id 463511067) |
 | 11:30 | 23 Eiffel Tower sold twice | scheduled (id 463696237) |
-| 13:00 | 25 Headless chicken Mike | to render + schedule |
+| 13:00 | 25 Headless chicken Mike | scheduled (id 463777251) |
 | 14:30 | 26 Emu War | to render + schedule |
 | 16:00 | 28 Hachiko | to render + schedule |
 | 17:30 | 30 Inventor buried in chip can | to render + schedule |
