@@ -38,6 +38,10 @@ Saturday 12.12 was moved accordingly: 16:00 Finland reindeer (id 464059105), 17:
 London Bridge (old quality) is a Metricool DRAFT (id 463781448, Sat 08:00) and must not publish; the new-quality London Bridge waits for the owner's approval.
 No new videos get scheduled until the owner approves the new-quality style.
 
+**2026-12-11 17:55 update (owner):** music is annoying -> post videos WITHOUT music (voice + sfx only: `NOMUSIC=1 python3 ../../lib/audio_engine.py`, then the make3d mastering chain; old renders can be re-muxed with `-c:v copy`). Owner: the audience is American, evening (our time) posts get the most views.
+Tonight (Fri 11.12): 18:30 Onoda, 20:00 Wojtek, 20:20 London Bridge v4 no music (id 464208050), 20:40 Hachiko NM (464208105), 21:00 Eiffel NM (464208181), 21:20 Chicken NM (464208242), 21:40 Emu NM (464208301), 22:00 Norton (464208315).
+Saturday now has only 16:00 Finland (464059105); Eiffel/Chicken/Emu moved to tonight. Files `out/* NM.mp4` = no-music versions.
+
 ### Older state (2026-12-11 ~10:00, before the evening-only rule)
 Friday 11.12 (all in Metricool already):
 | Time | Video | Status |
