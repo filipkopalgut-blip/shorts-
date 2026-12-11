@@ -1,6 +1,9 @@
 # Autopilot: daily Shorts production for "You See, History"
 
-The owner asked for this (2026-12-10): keep the channel publishing **6 Shorts a day** (owner raised it from 4 to 6 on 2026-12-10, from 11 Dec on),
+**NEW RULE 2026-12-11 (owner): 7 Shorts a day, only in the evening, 16:00-22:00 Europe/Bratislava** (morning posts got very few views). Never schedule before 16:00.
+**Also 2026-12-11: no new videos are scheduled until the owner approves the new-quality style (v24 London Bridge test, ricksclips-style stage pipeline); show each new video to the owner first.**
+
+Earlier (2026-12-10): keep the channel publishing Shorts daily (was 6/day),
 create new videos automatically when the queue runs low, upload them via Metricool,
 analyse which videos perform best and keep improving visuals, physics, voice and stories.
 Reply to the owner in Slovak; narration/titles/descriptions in English.
@@ -8,8 +11,8 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
 ## Each run
 
 1. **Queue check.** Metricool `getScheduledPosts` (blogId `8747019`, tz `Europe/Bratislava`)
-   for the next 4 days. Slots per day: 08:00, 10:00, 13:00, 16:00, 19:00, 21:00.
-   If 12 or more posts are still pending, skip production (only do step 2) and stop.
+   for the next 4 days. Slots per day (since 2026-12-11): 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00 (7/day, >= 45-60 min apart).
+   If 14 or more posts are still pending, skip production (only do step 2) and stop.
 2. **Analytics.** Metricool `getAnalyticsDataByMetrics` for YouTube: views, watch time,
    average view %, likes, subs per video. Append a short dated entry to `ANALYTICS.md`:
    top / bottom videos and what to copy or avoid (topic, hook, look, length, voice).

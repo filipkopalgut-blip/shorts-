@@ -32,7 +32,13 @@ Read this first, then `AUTOPILOT.md` (daily routine), `lib3d/README.md` (3D pipe
 - Analytics: `getAnalyticsDataByMetrics` with YTVP02/YTVP17/YTVP06; view numbers lag 1-2 days (null at first).
   The owner can send a screenshot of the YouTube app instead.
 
-## 3. Schedule (state on 2026-12-11 ~10:00)
+## 3. Schedule
+**2026-12-11 16:10 update (owner):** 7 Shorts/day, only 16:00-22:00 (slots 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00); never in the morning.
+Saturday 12.12 was moved accordingly: 16:00 Finland reindeer (id 464059105), 17:00 Eiffel (464059118), 18:00 Headless chicken (464059133), 19:00 Emu War (464059150); free: 20:00, 21:00, 22:00.
+London Bridge (old quality) is a Metricool DRAFT (id 463781448, Sat 08:00) and must not publish; the new-quality London Bridge waits for the owner's approval.
+No new videos get scheduled until the owner approves the new-quality style.
+
+### Older state (2026-12-11 ~10:00, before the evening-only rule)
 Friday 11.12 (all in Metricool already):
 | Time | Video | Status |
 |---|---|---|
@@ -92,7 +98,7 @@ Always check Metricool `getScheduledPosts` first so nothing is posted twice.
 7. Descriptions -> `YOUTUBE_DESCRIPTIONS.md`, story -> `used_stories.md`, commit + push, schedule.
 
 ## 5. Scheduled tasks already running (claude.ai scheduled tasks)
-- Daily 22:13: autopilot run (makes 6 videos if fewer than 12 posts are pending) following `AUTOPILOT.md`.
+- Daily 22:13: autopilot run following `AUTOPILOT.md` (now 7/day, evening slots 16:00-22:00, and nothing new scheduled until the owner approves the new style).
 - 2026-12-16 20:07: check the 15k goal and decide the format.
 
 ## 6. Rules
