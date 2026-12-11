@@ -58,7 +58,7 @@ Saturday 12.12:
 | 10:00 | 10 Finland reindeer | scheduled (id 463511067) |
 | 11:30 | 23 Eiffel Tower sold twice | scheduled (id 463696237) |
 | 13:00 | 25 Headless chicken Mike | scheduled (id 463777251) |
-| 14:30 | 26 Emu War | to render + schedule |
+| 14:30 | 26 Emu War | scheduled (id 463810703) |
 | 16:00 | 28 Hachiko | to render + schedule |
 | 17:30 | 30 Inventor buried in chip can | to render + schedule |
 | 19:00 | 31 Dancing plague 1518 | to render + schedule |
