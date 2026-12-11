@@ -26,3 +26,9 @@
 | Bitcoin pizzas (first 3D + new voice) | 11.12 08:00 | 2 (25 min old) |
 Total about 5,150. Lessons: the 4 videos published within one minute at 23:00 flopped; space uploads
 at least ~45-60 min apart. Winners are "Why a person did a strange thing" stories with a clear odd act.
+
+## 2026-12-11 22:15 (autopilot run)
+- **Metricool account limit reached.** Fri 21:00 Eiffel NM, 21:20 Chicken NM, 21:40 Emu NM and 22:00 Norton all ended with status ERROR "You have reached your Metricool account limit." Published tonight: 18:30 Onoda, 20:00 Wojtek, 20:20 London Bridge, 20:40 Hachiko NM.
+- Still pending: Sat 16:00 Finland (464059105) - will probably fail the same way until the plan limit resets or is raised. Hachiko duplicate 464398505 is a private draft.
+- Metricool YouTube analytics still lagging (views null/0), last known total ~5,150 views (owner screenshot 11.12 08:25).
+- No production this run: AUTOPILOT rule says nothing new is scheduled until the owner approves the new style; v30/v31 (no music) are ready in out/.
