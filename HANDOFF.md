@@ -56,7 +56,7 @@ Saturday 12.12:
 |---|---|---|
 | 08:00 | 24 London Bridge | scheduled (id 463630128) |
 | 10:00 | 10 Finland reindeer | scheduled (id 463511067) |
-| 11:30 | 23 Eiffel Tower sold twice | to render + schedule |
+| 11:30 | 23 Eiffel Tower sold twice | scheduled (id 463696237) |
 | 13:00 | 25 Headless chicken Mike | to render + schedule |
 | 14:30 | 26 Emu War | to render + schedule |
 | 16:00 | 28 Hachiko | to render + schedule |
