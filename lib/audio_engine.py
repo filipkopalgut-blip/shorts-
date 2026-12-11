@@ -228,6 +228,7 @@ env = lp(env, 4)
 env = env / (env.max() + 1e-9)
 duck = 1 - 0.35 * np.clip(env * 4, 0, 1)
 
+mus = mus * (0 if os.environ.get('NOMUSIC') else 1)
 mixed = voice * 1.0 + mus * duck * 0.55 + sfx * 0.55
 mixed = np.tanh(mixed * 1.2) / 1.2
 st = np.stack([mixed, mixed], 1)
