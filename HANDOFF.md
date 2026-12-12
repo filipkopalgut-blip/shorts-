@@ -45,6 +45,7 @@ Tonight (Fri 11.12): 18:30 Onoda, 20:00 Wojtek, 20:20 London Bridge v4 no music 
 Saturday now has only 16:00 Finland (464059105); Eiffel/Chicken/Emu moved to tonight. Files `out/* NM.mp4` = no-music versions.
 
 **2026-12-11 22:15: Metricool account limit reached** - Eiffel/Chicken/Emu/Norton failed (ERROR). Do not schedule more until the owner raises the plan or the limit resets; then re-schedule those four (NM files in out/).
+**2026-12-12 22:15:** limit OK again. Re-scheduled: Sun 13.12 19:00 Eiffel NM (465610546), 22:00 Chicken NM (465610910), Mon 14.12 19:00 Emu NM (465610934). Norton needs a no-music version first.
 
 ### Older state (2026-12-11 ~10:00, before the evening-only rule)
 Friday 11.12 (all in Metricool already):

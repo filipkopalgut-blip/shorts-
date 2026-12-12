@@ -32,3 +32,10 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 - Still pending: Sat 16:00 Finland (464059105) - will probably fail the same way until the plan limit resets or is raised. Hachiko duplicate 464398505 is a private draft.
 - Metricool YouTube analytics still lagging (views null/0), last known total ~5,150 views (owner screenshot 11.12 08:25).
 - No production this run: AUTOPILOT rule says nothing new is scheduled until the owner approves the new style; v30/v31 (no music) are ready in out/.
+
+## 2026-12-12 22:15 (autopilot run)
+- Metricool limit OK again: Sat 19:00 Finland published (youtube.com/shorts/0cqzkchSFlo).
+- Re-scheduled the no-music versions that failed on 11.12 (2/day rule, 19:00 + 22:00): Sun 13.12 19:00 Eiffel NM (465610546), Sun 22:00 Chicken NM (465610910), Mon 14.12 19:00 Emu NM (465610934). Mon 22:00 free.
+- Norton (failed 11.12) not re-scheduled: no no-music version exists yet. v30/v31 (no music) ready, waiting for owner approval.
+- Metricool YouTube analytics still empty (views null). Last known total ~5,150 (11.12 08:25).
+- No new production: waiting for owner approval of the new style.
