@@ -39,3 +39,10 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 - Norton (failed 11.12) not re-scheduled: no no-music version exists yet. v30/v31 (no music) ready, waiting for owner approval.
 - Metricool YouTube analytics still empty (views null). Last known total ~5,150 (11.12 08:25).
 - No new production: waiting for owner approval of the new style.
+
+## 2026-12-13 22:15 (autopilot run)
+- Published today: 19:00 Eiffel NM (youtube.com/shorts/N0BP8U-jJfY), 22:00 Chicken NM (youtube.com/shorts/yKvSZdG8a_w).
+- Pending: only Mon 14.12 19:00 Emu NM (465610934). Mon 22:00, Tue 15.12 and Wed 16.12 are empty.
+- Metricool YouTube daily metrics (YTEV01/02/03): 9.12 -> 1,394, 10.12 -> 3,935 in YTEV02 (looks like daily views); 11.-13.12 still null (lag). YTEV01 0/2/2/3 (likely subscribers gained).
+  So at least ~5,300 views counted by 10.12; goal 15,000 by Wed 16.12 still far away.
+- No new production/scheduling: waiting for owner approval of the new style (v30, v31 ready, no music; Norton needs a no-music version).
