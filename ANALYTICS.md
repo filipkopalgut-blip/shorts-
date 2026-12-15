@@ -51,3 +51,8 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 - Published today: 19:00 Emu NM (youtube.com/shorts/daO-9kKOzfU). Queue is now EMPTY (Tue 15.12, Wed 16.12 nothing scheduled).
 - Metricool YTEV02 (daily views): 9.12 1,394; 10.12 3,935; 11.12 591; 12.-14.12 null (lag). Counted so far ~5,920. Goal 15,000 by Wed 16.12 evening is very unlikely.
 - No new production/scheduling: still waiting for owner approval of the new style (v30, v31 ready without music).
+
+## 2026-12-15 22:15 (autopilot run)
+- Nothing posted today; Metricool queue empty (no owner approval for new videos yet).
+- Metricool YTEV02 daily views: 9.12 1,394; 10.12 3,935; 11.12 591; 12.12 120; 13.-15.12 null (lag). Counted ~6,040.
+- Trend: daily views falling fast since 10.12 (3,935 -> 591 -> 120) despite many uploads on 11.12. Goal 15,000 by Wed 16.12 will be missed; tomorrow's 20:07 goal check should propose the format switch.
