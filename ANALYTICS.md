@@ -56,3 +56,10 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 - Nothing posted today; Metricool queue empty (no owner approval for new videos yet).
 - Metricool YTEV02 daily views: 9.12 1,394; 10.12 3,935; 11.12 591; 12.12 120; 13.-15.12 null (lag). Counted ~6,040.
 - Trend: daily views falling fast since 10.12 (3,935 -> 591 -> 120) despite many uploads on 11.12. Goal 15,000 by Wed 16.12 will be missed; tomorrow's 20:07 goal check should propose the format switch.
+
+## 2026-12-16 20:07 GOAL CHECK (15,000 views by Wed 16.12)
+- Metricool YTEV02 daily views: 9.12 1,394; 10.12 3,935; 11.12 591; 12.12 120; 13.12 8; 14.-16.12 null (lag).
+- Total counted ~6,050 (owner screenshot 11.12 08:25 showed ~5,150). **Goal MISSED** (~40% of 15,000).
+- Pattern: two good days (9.-10.12, Big Ben / sauerkraut / ice / bear ~1k each), then collapse after mass posting on 11.12 (up to 14 uploads/day) and the posting pause 15.-16.12.
+- Per-video numbers for the modern videos (13 train for one girl, 14 AAirpass) are not available in Metricool, so the modern-vs-history comparison cannot be made from data.
+- **Decision: switch to "What if you..." scenario videos** (hypothetical, present-day, second person, Rick's Clips genre with our own stories/look/characters). Reasons: the hook "What if you..." is already our strongest opener, the owner asked for the Rick's Clips style, and scenarios are not limited by verifiable-history research. New batches still need the owner's approval of the style before scheduling.

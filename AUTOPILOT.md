@@ -4,6 +4,8 @@
 (Superseded: 7/day 16:00-22:00 rule from earlier on 2026-12-11.)
 **Also 2026-12-11: no new videos are scheduled until the owner approves the new-quality style (v24 London Bridge test, ricksclips-style stage pipeline); show each new video to the owner first.**
 
+**FORMAT SWITCH 2026-12-16 (goal check, 15k missed with ~6,050 views): new batches are "What if you..." hypothetical scenario videos (present day, second person, our own stories/look/characters, no copying of other creators). No history format for new batches. Owner approval of the style is still required before scheduling.**
+
 Earlier (2026-12-10): keep the channel publishing Shorts daily (was 6/day),
 create new videos automatically when the queue runs low, upload them via Metricool,
 analyse which videos perform best and keep improving visuals, physics, voice and stories.
