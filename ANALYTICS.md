@@ -63,3 +63,6 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 - Pattern: two good days (9.-10.12, Big Ben / sauerkraut / ice / bear ~1k each), then collapse after mass posting on 11.12 (up to 14 uploads/day) and the posting pause 15.-16.12.
 - Per-video numbers for the modern videos (13 train for one girl, 14 AAirpass) are not available in Metricool, so the modern-vs-history comparison cannot be made from data.
 - **Decision: switch to "What if you..." scenario videos** (hypothetical, present-day, second person, Rick's Clips genre with our own stories/look/characters). Reasons: the hook "What if you..." is already our strongest opener, the owner asked for the Rick's Clips style, and scenarios are not limited by verifiable-history research. New batches still need the owner's approval of the style before scheduling.
+
+## 2026-12-16 22:15 (autopilot run)
+- Queue empty, nothing posted today. Goal check at 20:07 logged above (missed, format switch to What-if scenarios). No production: waiting for owner approval of the new style.
