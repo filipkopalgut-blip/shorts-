@@ -3,7 +3,8 @@
 import * as THREE from 'three';
 export { THREE };
 
-export const W = 1080, H = 1920;
+const _q = new URLSearchParams(globalThis.location ? location.search : '');
+export const W = +(_q.get('w') || 1080), H = +(_q.get('h') || 1920);
 const deg = Math.PI / 180;
 export const lerp = (a, b, u) => a + (b - a) * u;
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));

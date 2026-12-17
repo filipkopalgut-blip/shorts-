@@ -10,7 +10,7 @@ renderer.setSize(WD.W, WD.H); renderer.setPixelRatio(1);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
 const cam = new THREE.PerspectiveCamera(35, WD.W / WD.H, 0.1, 400);
-const scenes = V.build(WD);
+const scenes = await V.build(WD);
 // FX (batch v18+): cinematic depth of field + ambient occlusion via post-processing
 const FX = V.FX || null; let composer = null, rp = null, bokeh = null, ao = null;
 if (FX) {
