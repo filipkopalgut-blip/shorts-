@@ -83,3 +83,7 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 Owner thinks YouTube marked the channel as AI. Evidence against a channel-wide block: Emu War (14.12) still got 1,100.
 Most likely cause: the 11.12 mass upload (14 Shorts in one day, several 20 min apart) -> YouTube stopped showing most of those (0-8 views = almost no feed impressions); single, spaced uploads (Emu) can still take off.
 Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "shown in feed" per video.
+
+## 17.12 long-form pilot published
+- YouTube (You See, History): "What If You Found a Watch That Could Rewind One Minute?" 8:51, https://www.youtube.com/watch?v=Q1nraxHABEU (19:50, owner asked)
+- TikTok @whatifstories46: 49 s teaser, https://www.tiktok.com/@whatifstories46/video/7720333140929023254 (18:55)
