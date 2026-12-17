@@ -66,3 +66,20 @@ at least ~45-60 min apart. Winners are "Why a person did a strange thing" storie
 
 ## 2026-12-16 22:15 (autopilot run)
 - Queue empty, nothing posted today. Goal check at 20:07 logged above (missed, format switch to What-if scenarios). No production: waiting for owner approval of the new style.
+
+## 2026-12-17 (owner screenshot, YouTube channel grid)
+| Video | Published | Views |
+|---|---|---|
+| Emu War (NM) | 14.12 19:00 | 1,100 |
+| Chicken (NM) | 13.12 22:00 | 1 |
+| Eiffel (NM) | 13.12 19:00 | 1 |
+| Finland reindeer | 12.12 19:00 | 8 |
+| "Short 3 How it works" (not ours, dog design preview) | ? | 92 |
+| Hachiko (NM) | 11.12 20:40 | 1 |
+| London Bridge | 11.12 20:20 | 0 |
+| Wojtek bear | 11.12 20:00 | 0 |
+| Airplane / Pixels / Paperclip / Google / Pudding / Fighter jet / Bitcoin | 11.12 | 2-8 each |
+| Bear in college / Admiral ice / Cook sauerkraut | 10.12 | 1,100-1,300 each |
+Owner thinks YouTube marked the channel as AI. Evidence against a channel-wide block: Emu War (14.12) still got 1,100.
+Most likely cause: the 11.12 mass upload (14 Shorts in one day, several 20 min apart) -> YouTube stopped showing most of those (0-8 views = almost no feed impressions); single, spaced uploads (Emu) can still take off.
+Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "shown in feed" per video.
