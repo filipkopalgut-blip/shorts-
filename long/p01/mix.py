@@ -1,6 +1,6 @@
 # builds mix.wav: vo (offset 6 s) + soft rain bed + rewind whoosh/ticks at each rewind
 import json, numpy as np, soundfile as sf
-SR = 48000; DUR = 486.44; OFF = 6.0
+import re; SR = 48000; DUR = float(re.search(r'DUR = ([\d.]+)', open('scene3d.js').read()).group(1)); OFF = 6.0
 REW = json.load(open('shots.json'))['rewinds']; SH = json.load(open('shots.json'))['shots']
 vo, sr = sf.read('vo.wav');
 if vo.ndim > 1: vo = vo.mean(1)

@@ -11,8 +11,15 @@ pst = [starts[i] for i in range(N)] + [DUR]
 pst[0] = 0.0
 
 def P(p, l, fov=34): return {'p': p, 'l': l, 'fov': fov}
-def push(a, b, k=0.25):  # slow push-in from a toward its look point
-    return {'from': a, 'to': {'p': [a['p'][i] + (a['l'][i] - a['p'][i]) * k for i in range(3)], 'l': a['l'], 'fov': a['fov']}}
+import math
+ARC = [0]
+def push(a, b, k=0.25):  # push-in toward the look point plus a slow sideways arc around it (alternating direction)
+    ARC[0] += 1; ang = (0.11 if ARC[0] % 2 else -0.11)
+    def rot(p, g):
+        dx, dz = p[0] - a['l'][0], p[2] - a['l'][2]; c, sn = math.cos(g), math.sin(g)
+        return [a['l'][0] + dx * c - dz * sn, p[1], a['l'][2] + dx * sn + dz * c]
+    f = rot(a['p'], -ang); q = [a['p'][i] + (a['l'][i] - a['p'][i]) * k for i in range(3)]; q = rot(q, ang); q[1] += 0.08 if ARC[0] % 3 == 0 else -0.04
+    return {'from': {'p': f, 'l': a['l'], 'fov': a['fov']}, 'to': {'p': q, 'l': a['l'], 'fov': a['fov'] * 0.93}}
 CAM = {
  'bank':  {'wide': P([0, 1.8, 9.5], [0, 2.6, -1], 36), 'med': P([1.6, 1.6, 3.2], [0, 1.35, 0.2], 32), 'close': P([0.55, 1.72, 1.45], [0, 1.62, 0.2], 28), 'sign': P([0, 3.5, 3], [0, 6.1, -2.3], 34)},
  'shop':  {'wide': P([0.3, 2.0, 3.6], [0, 2.1, -2.9], 38), 'ots': P([0.75, 1.78, 2.0], [0, 1.45, -1.6], 32), 'rev': P([-0.5, 1.55, -1.35], [0.2, 1.65, 0.6], 30), 'watch': P([0.05, 1.45, -0.45], [-0.2, 1.13, -0.9], 30), 'keeper': P([0.9, 1.55, 0.3], [0, 1.6, -1.9], 28), 'clocks': P([-1.5, 2.2, -1.2], [-2.5, 2.4, -2.9], 40)},
@@ -26,20 +33,20 @@ CAM = {
 # paragraph -> list of (scene, cam, extras)
 B = {
  0:  [('shop', 'watch', {}), ('street', 'shopfront', {}), ('cross', 'wide', {'cross': 'boy'})],
- 1:  [('bank', 'wide', {'anim': 'sad'}), ('bank', 'sign', {}), ('bank', 'med', {'anim': 'sad'}), ('bank', 'close', {'anim': 'sad'})],
+ 1:  [('bank', 'wide', {'anim': 'sad'}), ('bank', 'close', {'anim': 'sad'}), ('bank', 'sign', {}), ('bank', 'med', {'anim': 'sad'}), ('bank', 'close', {'anim': 'no'})],
  2:  [('street', 'walk', {'walk': [-8, 0.5]}), ('street', 'walk2', {'walk': [-2, 2.6]}), ('street', 'shopfront', {})],
- 3:  [('shop', 'wide', {}), ('shop', 'clocks', {}), ('shop', 'ots', {}), ('shop', 'keeper', {})],
+ 3:  [('shop', 'wide', {}), ('shop', 'clocks', {}), ('shop', 'rev', {}), ('shop', 'ots', {}), ('shop', 'keeper', {})],
  4:  [('shop', 'watch', {}), ('shop', 'keeper', {}), ('shop', 'rev', {'anim': 'agree'}), ('shop', 'watch', {}), ('shop', 'rev', {'anim': 'no'})],
  5:  [('room', 'wide', {}), ('room', 'table', {}), ('room', 'floor', {'broken': True}), ('room', 'table', {}), ('room', 'face', {})],
  6:  [('room', 'table', {}), ('room', 'face', {'anim': 'agree'}), ('room', 'wide', {})],
  7:  [('room', 'window', {'anim': 'sad'}), ('room', 'face', {'anim': 'sad'})],
  8:  [('street', 'walk', {'walk': [-6, 2]}), ('club', 'wide', {}), ('club', 'side', {})],
- 9:  [('club', 'cards', {}), ('club', 'face', {}), ('club', 'wide', {}), ('club', 'cards', {})],
- 10: [('pent', 'back', {}), ('pent', 'face', {})],
+ 9:  [('club', 'cards', {}), ('club', 'face', {'anim': 'agree'}), ('club', 'wide', {}), ('club', 'face', {}), ('club', 'cards', {})],
+ 10: [('pent', 'back', {}), ('pent', 'face', {}), ('pent', 'back', {'anim': 'no'}), ('pent', 'face', {'anim': 'sad'})],
  11: [('club', 'wide', {'grey': True}), ('club', 'grey', {'grey': True}), ('club', 'face', {'grey': True}), ('club', 'grey', {'grey': True})],
  12: [('room', 'window', {'anim': 'sad'}), ('room', 'face', {'anim': 'sad'}), ('room', 'table', {})],
  13: [('street', 'shopfront', {}), ('shop', 'ots', {}), ('shop', 'keeper', {}), ('shop', 'rev', {'anim': 'sad'})],
- 14: [('street', 'walk', {'walk': [2.6, 9]}), ('street', 'wide', {})],
+ 14: [('street', 'walk', {'walk': [2.6, 9]}), ('river', 'close', {'anim': 'sad'}), ('street', 'wide', {})],
  15: [('river', 'water', {}), ('river', 'back', {'throw': 1.5}), ('river', 'close', {}), ('room', 'table', {})],
  16: [('room', 'wide', {}), ('room', 'window', {}), ('room', 'face', {'anim': 'agree'})],
  17: [('cross', 'wide', {'cross': 'boy'}), ('cross', 'boy', {'cross': 'boy'}), ('cross', 'carpov', {'cross': 'car'}), ('cross', 'boy', {'cross': 'boy'})],
@@ -62,11 +69,11 @@ def cam(scene, name, ex, t0, t1):
         if name == 'shopfront': return push(P([2.0, 1.6, 3.4], [3.2, 2.0, -3.8], 36), None, 0.3)
         return push(P([-4, 2.2, 9], [1, 1.8, -3], 38), None, 0.15)
     c = CAM[scene][name]
-    return push(c, None, 0.12 if name in ('wide', 'back', 'water') else 0.22)
+    return push(c, None, 0.2 if name in ('wide', 'back', 'water') else 0.32)
 shots = []
 for i in range(N):
     beats = B[i]; t0, t1 = pst[i], pst[i + 1]
-    n = max(len(beats), round((t1 - t0) / 6.5)); d = (t1 - t0) / n
+    n = max(len(beats), round((t1 - t0) / 4.6)); d = (t1 - t0) / n
     for k in range(n):
         sc, nm, ex = beats[k % len(beats)]; a = t0 + k * d
         sh = {'t': round(a, 2), 's': sc, **cam(sc, nm, ex, a, a + d)}

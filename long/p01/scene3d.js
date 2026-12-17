@@ -1,7 +1,7 @@
 // Long-form pilot 01: "What If You Found a Watch That Could Rewind One Minute?" (16:9, dark cinematic noir)
 // One realistic rigged character (hero); everyone else is a dark silhouette of the same model.
 // shots.json (made by shots.py from words.json) holds SHOTS and the rewind times.
-export const DUR = 486.44;
+export const DUR = 530.85;
 export const FX = { dof: true, aperture: 0.0014, maxblur: 0.01 };
 const J = await (await fetch(new URL('./shots.json', import.meta.url))).json();
 export const SHOTS = J.shots;
@@ -27,7 +27,7 @@ export async function build(WD) {
   function actor(anim, { x = 0, z = 0, ry = 0, h = 1.8, dark = false, tint = null, offset = 0 } = {}) {
     const m = SkU.clone(rpm.scene);
     m.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; o.frustumCulled = false;
-      if (dark) o.material = new THREE.MeshStandardMaterial({ color: '#08080a', roughness: 0.9 });
+      if (dark) o.material = new THREE.MeshStandardMaterial({ color: '#1c1c22', roughness: 0.75 });
       else if (tint) for (const [k, c] of Object.entries(tint)) if (o.name.toLowerCase().includes(k)) { o.material = o.material.clone(); o.material.color = new THREE.Color(c); } } });
     m.updateMatrixWorld(true); const bb = new THREE.Box3().setFromObject(m, true); m.scale.setScalar(h / (bb.max.y - bb.min.y));
     m.position.set(x, 0, z); m.rotation.y = ry;
@@ -73,14 +73,14 @@ export async function build(WD) {
     s.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: '#9fb4d8', transparent: true, opacity: 0.32 })));
     return (t, dirn = 1) => { for (let i = 0; i < n; i++) { const [x, y0, z, ph] = base[i]; const y = ((y0 - (t + ph * 3) * 11 * dirn) % 9 + 9) % 9; pos.set([x, y, z, x - 0.03, y + 0.35, z], i * 6); } g.attributes.position.needsUpdate = true; };
   }
-  function scene(bg = '#05070c', fog = 0.05, hemi = 0.32) { hemi *= 2.2;
+  function scene(bg = '#05070c', fog = 0.05, hemi = 0.32) { hemi *= 2.8;
     const s = new THREE.Scene(); s.background = new THREE.Color(bg); s.fog = new THREE.FogExp2(bg, fog);
     const h = new THREE.HemisphereLight('#2a3a60', '#05050a', hemi); s.add(h);
     s.userData = { exp: 1.0, update: [], hemi: h }; return s;
   }
   function spot(s, p, tg, col = '#ffd49a', I = 50, ang = 0.55, beam = true) {
     const l = new THREE.SpotLight(col, I, 16, ang, 0.45, 1.4); l.position.set(...p); l.target.position.set(...tg); l.castShadow = true; l.shadow.mapSize.set(1024, 1024); l.shadow.bias = -0.0004; s.add(l, l.target);
-    if (beam) { const len = Math.hypot(p[0] - tg[0], p[1] - tg[1], p[2] - tg[2]); const b = mesh(new THREE.ConeGeometry(Math.tan(ang) * len * 0.9, len, 32, 1, true), mat(col, { transparent: true, opacity: 0.05, extra: { side: THREE.DoubleSide, blending: THREE.AdditiveBlending } }), { cast: false, recv: false });
+    if (beam) { const len = Math.hypot(p[0] - tg[0], p[1] - tg[1], p[2] - tg[2]); const b = mesh(new THREE.ConeGeometry(Math.tan(ang) * len * 0.9, len, 32, 1, true), mat(col, { transparent: true, opacity: 0.022, extra: { side: THREE.DoubleSide, blending: THREE.AdditiveBlending } }), { cast: false, recv: false });
       b.position.set((p[0] + tg[0]) / 2, (p[1] + tg[1]) / 2, (p[2] + tg[2]) / 2); b.lookAt(...p); b.rotateX(-Math.PI / 2); s.add(b); }
     return l;
   }
@@ -197,6 +197,7 @@ export async function build(WD) {
     const hero = actor('idle', { x: 0.3, z: -1.2, ry: Math.PI, tint: { top: '#1c1c22', bottom: '#141418' } }); s.add(hero);
     spot(s, [1.8, 3.2, 1.2], [0.3, 1.2, -1.2], '#ffc890', 30, 0.45, false);
     const glass = new THREE.PointLight('#ffb070', 1.5, 5, 1.6); glass.position.set(1.5, 1.5, 1); s.add(glass);
+    s.userData.update.push((t, sh) => hero.userData.setAnim(sh.anim || 'idle'));
   }
   // ===== 7. river at night: stone bridge railing, black water =====
   { const s = scene('#03050a', 0.06, 0.25); S.river = s;
@@ -240,7 +241,7 @@ export async function build(WD) {
   for (const s of Object.values(S)) s.userData.update.push((t) => {
     hands(t); actors.forEach(a => a.userData.mixer.setTime(a.userData.offset + t));
     const rw = REW.find(r => t > r && t < r + 1.6); const k = rw === undefined ? 0 : Math.sin(Math.PI * (t - rw) / 1.6);
-    s.userData.exp = 1.0 + k * 0.9; s.userData.hemi.color.setRGB(0.16 + k * 0.4, 0.23 + k * 0.5, 0.38 + k * 0.62); s.userData.hemi.intensity = (s.userData.baseHemi ??= s.userData.hemi.intensity) + k * 1.5;
+    s.userData.exp = 1.4 + k * 0.9; s.userData.hemi.color.setRGB(0.16 + k * 0.4, 0.23 + k * 0.5, 0.38 + k * 0.62); s.userData.hemi.intensity = (s.userData.baseHemi ??= s.userData.hemi.intensity) + k * 1.5;
   });
   return S;
 }
