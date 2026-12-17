@@ -87,3 +87,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 ## 17.12 long-form pilot published
 - YouTube (You See, History): "What If You Found a Watch That Could Rewind One Minute?" 8:51, https://www.youtube.com/watch?v=Q1nraxHABEU (19:50, owner asked)
 - TikTok @whatifstories46: 49 s teaser, https://www.tiktok.com/@whatifstories46/video/7720333140929023254 (18:55)
+- YouTube Short v31 Dancing plague published 20:13 (owner asked): https://www.youtube.com/shorts/mIMz0XcBmHI
