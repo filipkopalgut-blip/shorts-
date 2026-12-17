@@ -88,3 +88,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - YouTube (You See, History): "What If You Found a Watch That Could Rewind One Minute?" 8:51, https://www.youtube.com/watch?v=Q1nraxHABEU (19:50, owner asked)
 - TikTok @whatifstories46: 49 s teaser, https://www.tiktok.com/@whatifstories46/video/7720333140929023254 (18:55)
 - YouTube Short v31 Dancing plague published 20:13 (owner asked): https://www.youtube.com/shorts/mIMz0XcBmHI
+- Autopilot 17.12 22:13: queue empty after today (pilot 19:50, v31 Short 20:13, TikTok teaser 18:55 all published on owner request). Metricool daily views YTEV02: 12.12 120, 13.12 8, 14.12 943; 15.-17.12 not yet reported. Nothing new scheduled (owner approval rule).
