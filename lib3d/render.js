@@ -5,7 +5,7 @@ const path = require('path'), fs = require('fs');
 const dir = path.resolve(process.argv[2]);
 const workers = parseInt(process.argv[3] || '3');
 const preview = process.argv.slice(4).map(Number);
-const FPS = 30;
+const FPS = +(process.env.FPS || 30);
 const VW = +(process.env.W || 1080), VH = +(process.env.H || 1920);
 (async () => {
   const ARGS = { args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files', '--disable-web-security'] };
