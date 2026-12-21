@@ -92,3 +92,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - Autopilot 18.12 22:13: queue empty, nothing scheduled (owner approval rule; Pringles question to owner still open). YTEV02: 14.12 943, 15.12 216; 16.-18.12 not yet reported.
 - Autopilot 19.12 22:13: queue empty, nothing scheduled (owner approval rule; Pringles question still open). YTEV02 unchanged: 14.12 943, 15.12 216; 16.-19.12 still not reported by Metricool.
 - Autopilot 20.12 22:13: queue empty, nothing scheduled (owner approval rule; Pringles question still open). YTEV02: 14.12 943, 15.12 216, 16.12 n/a, 17.12 890 (day of pilot + v31); 18.-20.12 not reported yet.
+- 21.12: owner approved v30 Pringles Short -> scheduled 21.12 19:00 (id 478155134).
