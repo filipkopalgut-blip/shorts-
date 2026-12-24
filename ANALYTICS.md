@@ -96,3 +96,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - Autopilot 21.12 22:13: v30 Pringles FAILED at 19:00 with "You have reached your Metricool account limit" (same error as 11.12). YTEV02: 17.12 890, 18.12 9; 19.-21.12 not reported. Nothing new scheduled.
 - Autopilot 22.12 22:13: queue empty; v30 still failed (account limit), not re-scheduled (waiting for owner). YTEV02: 17.12 890, 18.12 9, 19.12 246; 20.-22.12 not reported.
 - Autopilot 23.12 22:13: queue empty; v30 still unposted (waiting for owner). YTEV02: 17.12 890, 18.12 9, 19.12 246, 20.12 3; 21.-23.12 not reported.
+- Autopilot 24.12 22:13: queue empty; v30 still unposted (waiting for owner). YTEV02: 19.12 246, 20.12 3, 21.12 3; 22.-24.12 not reported.
