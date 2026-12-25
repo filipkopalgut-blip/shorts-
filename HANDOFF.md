@@ -4,6 +4,11 @@ Written 2026-12-11 (Friday) ~10:00 Europe/Bratislava by the session that built t
 Read this first, then `AUTOPILOT.md` (daily routine), `lib3d/README.md` (3D pipeline),
 `ANALYTICS.md` (what works), `YOUTUBE_DESCRIPTIONS.md`, `used_stories.md`.
 
+## 0. NEWEST STATE (2026-12-25)
+Owner: 2 Shorts a day (25.12 only one), Shorts only, better quality. The old "6 videos/day" scheduled task is deleted; a new one runs daily at 10:13 Bratislava. New engine: `lib_s2/`. Current rules: top of `AUTOPILOT.md`.
+Metricool free plan allows 20 posts a month and December is used up until 1 January. v30 Pringles was never posted because of it.
+v32 "hole through the Earth" is the first video in the new look and waits for the owner's approval.
+
 ## 1. The channel and the owner
 - YouTube Shorts channel **"You See, History"** (@OddActsOfHistory, channel id UCSY414WpyuiDhhwxMUGB7jA).
 - Owner speaks **Slovak**: always answer in Slovak. Narration, titles, captions and descriptions are **English**.

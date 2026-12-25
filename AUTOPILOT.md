@@ -1,5 +1,14 @@
 # Autopilot: daily Shorts production for "You See, History"
 
+## CURRENT RULES (owner, 2026-12-25) - these win over everything older below
+- **2 Shorts a day, every day. Shorts only, no long videos.** Slots 19:00 and 22:00 Europe/Bratislava (US audience). No music, voice + sound effects only.
+- **Better quality than before.** Use the new engine `lib_s2/` (read `lib_s2/README.md`; example `videos/v32`). `lib3d/` is the old look.
+- Format: "What if you..." scenarios with real, checked science or facts; sources and simplifications go in the description.
+- The scheduled task runs daily at 10:13 Europe/Bratislava and makes **only what is missing** for that day's two slots (max 2 videos). If 2 or more finished videos already wait for the owner's approval, make nothing new.
+- **Show every new video to the owner first; schedule or publish only after they approve it.**
+- **Metricool free plan = 20 published posts a month, reset on the 1st.** At 2 a day that lasts about 10 days. Over the limit posts fail with "You have reached your Metricool account limit" (11.12 and 21.12). Count this month's published posts before scheduling and tell the owner in time.
+
+
 **NEWEST RULE 2026-12-11 23:00 (owner): only 2 Shorts a day, at 19:00 and 22:00 Europe/Bratislava** (US audience; many closely spaced posts got 2-6 views each). Videos have NO background music (voice + sfx only).
 (Superseded: 7/day 16:00-22:00 rule from earlier on 2026-12-11.)
 **Also 2026-12-11: no new videos are scheduled until the owner approves the new-quality style (v24 London Bridge test, ricksclips-style stage pipeline); show each new video to the owner first.**
@@ -15,14 +24,14 @@ Reply to the owner in Slovak; narration/titles/descriptions in English.
 
 1. **Queue check.** Metricool `getScheduledPosts` (blogId `8747019`, tz `Europe/Bratislava`)
    for the next 4 days. Slots per day (since 2026-12-11 23:00): 19:00 and 22:00 only (2/day).
-   If 4 or more posts are still pending, skip production (only do step 2) and stop.
+   Make only what is missing for today's two slots.
 2. **Analytics.** Metricool `getAnalyticsDataByMetrics` for YouTube: views, watch time,
    average view %, likes, subs per video. Append a short dated entry to `ANALYTICS.md`:
    top / bottom videos and what to copy or avoid (topic, hook, look, length, voice).
-3. **Pick 6 new stories.** True, verifiable, not in `used_stories.md`. Bias toward
+3. **Pick the missing stories (max 2 a day).** True, verifiable, not in `used_stories.md`. Bias toward
    the themes/hook styles that performed best in `ANALYTICS.md`; try 1 new genre per batch
    (modern/trending stories, science, animals, money, engineering, travel...).
-4. **Make each video** (3D pipeline, see `lib3d/README.md`):
+4. **Make each video** (since v32 with `lib_s2/README.md`; the `lib3d` commands below are the old pipeline):
    - Rick's Clips spec: "What if you..." hook in the first 3 s, "You see" pivot,
      payoff on the last word, 55-66 s, 190-245 words, one-word captions.
    - Voice (user: "exactly the voice we want", the v15 Bitcoin video): `python3 ../../lib/tts.py "am_liam:0.65+am_fenrir:0.35" 1.15`

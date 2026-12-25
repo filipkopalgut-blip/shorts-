@@ -1,0 +1,14 @@
+# s2: the video engine since v32 (25 Dec 2026)
+
+three.js 0.187 in headless Chromium, Poly Haven textures/models/skies (CC0), our own 2D vector characters with live
+expressions standing in the 3D set, depth of field + bloom + whip blur, captions and counters drawn over the frame. No music.
+
+1. `videos/vN/script.txt`, TTS (locked voice), then `hl.txt` (yellow words).
+2. `videos/vN/scene.js`: sets + `SHOTS` = `[first words of the shot, set, (t,u,d)=>{pose, camera, return fx}]`. Start from v32. About 30 shots a minute.
+3. `bash lib_s2/setup.sh videos/vN` fills `/home/user/work/s2` (assets ~400 MB, not in git). Add new Poly Haven names to `fetch.py`.
+4. Look first: `cd /home/user/work/s2 && bash sheet.sh ".2 .8" 0,1,2,3` gives `/tmp/sheet_a.jpg` and `sheet_b.jpg` (fractions separated by SPACES, shot numbers by commas).
+5. `node render.cjs full 3` (resumable; delete `frames/` for a new video).
+6. `videos/vN/video.py` (sound effects), then `bash lib_s2/finish.sh videos/vN out/<name>.mp4`.
+
+Characters live in `char.js` (`LOOK`: hero, ivan, oleg; expressions `F`; props spade and book).
+Glowing rock: keep the base colour dark and let `hot()` glow, otherwise lava turns pink.

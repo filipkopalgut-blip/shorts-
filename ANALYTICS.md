@@ -97,3 +97,8 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - Autopilot 22.12 22:13: queue empty; v30 still failed (account limit), not re-scheduled (waiting for owner). YTEV02: 17.12 890, 18.12 9, 19.12 246; 20.-22.12 not reported.
 - Autopilot 23.12 22:13: queue empty; v30 still unposted (waiting for owner). YTEV02: 17.12 890, 18.12 9, 19.12 246, 20.12 3; 21.-23.12 not reported.
 - Autopilot 24.12 22:13: queue empty; v30 still unposted (waiting for owner). YTEV02: 19.12 246, 20.12 3, 21.12 3; 22.-24.12 not reported.
+
+## 25.12 new look, 2 Shorts a day
+- 15k goal missed (~6,050 views by 16.12), so the format is now "What if you..." scenarios.
+- v32 is the first video in the new s2 engine. Big upgrades: real PBR textures, models and skies (Poly Haven); our own hand-drawn style characters with 10+ expressions and moving arms; 30 shots instead of about 10; depth of field, glowing rock, whip cuts; counters (miles, °F, mph).
+- v30 Pringles failed on 21.12 because the Metricool free plan (20 posts a month) was used up.

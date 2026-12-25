@@ -33,3 +33,4 @@
 - Wojtek the soldier bear, Monte Cassino (1942-44) - "Why a Bear Joined the Army" (3D)
 - Fredric Baur buried in a Pringles can (2008) - "Why an Inventor Was Buried in a Chip Can" (3D)
 - Dancing Plague of 1518, Strasbourg - "Why a Whole City Could Not Stop Dancing" (3D)
+- What if you jumped into a hole through the Earth (Kola borehole, 38-minute gravity tunnel) - "What If You Jumped Into a Hole Through the Earth?" (v32, s2 engine)

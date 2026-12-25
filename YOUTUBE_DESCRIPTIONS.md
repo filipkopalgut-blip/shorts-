@@ -523,3 +523,21 @@ Sources: John Waller, "A Time to Dance, a Time to Die" (2008); Strasbourg city r
 
 #shorts #history #medieval #strasbourg #mystery #didyouknow
 ```
+
+---
+
+## 32
+**Title:** What If You Jumped Into a Hole Through the Earth?
+**Backup titles:** You'd Fall Through the Earth in 38 Minutes · Don't Miss the Edge · What If You Dug Straight Through the Earth?
+
+```
+What if you dug a hole straight through the Earth and jumped in? You'd fall for about 38 minutes, pop out on the other side, and if you missed the edge, you'd fall all the way back.
+
+The deepest hole humans ever drilled is the Kola Superdeep Borehole in Russia: 40,230 feet (7.6 miles) deep and only about 9 inches wide. At the bottom the rock was 356°F, far hotter than expected, and it behaved more like plastic than stone.
+
+Note: this is a thought experiment. It ignores heat, air and the Earth's spin. The 38 minutes comes from a 2015 paper that uses the Earth's real density; the top speed is our own estimate. For most of the mainland United States, the exact opposite point is in the Indian Ocean.
+Sources: Alexander Klotz, "The Gravity Tunnel in a Non-Uniform Earth", American Journal of Physics (2015); Scientific American and Atlas Obscura on the Kola Superdeep Borehole.
+3D models and textures: Poly Haven (CC0).
+
+#shorts #whatif #science #earth #space #didyouknow
+```
