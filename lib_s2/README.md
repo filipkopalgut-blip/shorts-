@@ -7,7 +7,7 @@ expressions standing in the 3D set, depth of field + bloom + whip blur, captions
 2. `videos/vN/scene.js`: sets + `SHOTS` = `[first words of the shot, set, (t,u,d)=>{pose, camera, return fx}]`. Start from v32. About 30 shots a minute.
 3. `bash lib_s2/setup.sh videos/vN` fills `/home/user/work/s2` (assets ~400 MB, not in git). Add new Poly Haven names to `fetch.py`.
 4. Look first: `cd /home/user/work/s2 && bash sheet.sh ".2 .8" 0,1,2,3` gives `/tmp/sheet_a.jpg` and `sheet_b.jpg` (fractions separated by SPACES, shot numbers by commas).
-5. `node render.cjs full 3` (resumable; delete `frames/` for a new video).
+5. `node render.cjs full 3` (never more than 3 browsers: a fourth runs out of 16 GB memory and gives black frames; resumable; delete `frames/` for a new video).
 6. `videos/vN/video.py` (sound effects), then `bash lib_s2/finish.sh videos/vN out/<name>.mp4`.
 
 Characters live in `char.js` (`LOOK`: hero, ivan, oleg; expressions `F`; props spade and book).

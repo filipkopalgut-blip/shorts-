@@ -11,5 +11,5 @@ window.shots=SHOTS.map(s=>s.t0);window.DUR=DUR;
 window.go=(t,q=.93)=>{const fx=frame(t,DUR);render(fx,t);x.drawImage(A.r.domElement,0,0);
  for(const h of HUD){const y=h.y*1920;if(h.bg){x.save();x.translate(540,y);x.scale(h.k,h.k);x.rotate(-.03);x.font=`${h.size}px "Lilita One"`;const w=x.measureText(h.s).width+90,hh=h.size*1.45;x.fillStyle='#2b1030';x.beginPath();x.roundRect(-w/2-10,-hh/2-10,w+20,hh+20,30);x.fill();x.fillStyle=h.bg;x.beginPath();x.roundRect(-w/2,-hh/2,w,hh,22);x.fill();x.restore();T(h.s,540,y+4,h.size,h.c,h.k,.0,-.03);}else T(h.num?Number(h.s).toLocaleString('en-US'):h.s,540,y,h.size,h.c,h.k);}
  let i=ws.length-1;while(i&&ws[i].s>t)i--;const w=ws[i],s=w.w.replace(/[.,?!:;]+$/,''),key=KEY.has(s.toLowerCase());const d=t-w.s,k=d<.13?.72+.28*back(d/.13):1;T(s,540,1340,key?124:112,key?'#ffd93a':'#fff',k,.2);
- return o.toDataURL('image/jpeg',q);};window.ready=true;
+ return o.toDataURL('image/jpeg',q);};let gone=false;A.r.domElement.addEventListener('webglcontextlost',()=>{gone=true;});window.lost=()=>gone||A.r.getContext().isContextLost();window.ready=true;
 </script>
