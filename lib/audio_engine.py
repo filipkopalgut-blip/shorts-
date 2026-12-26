@@ -191,7 +191,7 @@ def crackle(t0, t1, g=0.06):
         k += int(rng.exponential(0.05) * SR)
         if k < n:
             m = min(n - k, 300)
-            x[k:k + m] += hp(noise(m / SR), 2000)[:m] * np.exp(-np.arange(m) / 40) * 3
+            x[k:k + m] += hp(noise((m + 2) / SR), 2000)[:m] * np.exp(-np.arange(m) / 40) * 3
     place(sfx, x, t0, g)
 
 def baa(t, g=0.25):

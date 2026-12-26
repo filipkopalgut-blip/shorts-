@@ -541,3 +541,39 @@ Sources: Alexander Klotz, "The Gravity Tunnel in a Non-Uniform Earth", American 
 
 #shorts #whatif #science #earth #space #didyouknow
 ```
+
+---
+
+## 33
+**Title:** What If a Whale Swallowed You?
+**Backup titles:** He Was Inside a Whale for 30 Seconds · Only One Whale Could Swallow You · The Diver a Whale Spat Out
+
+```
+What if a whale swallowed you? In June 2021, a lobster diver off Cape Cod, Massachusetts, says it almost happened to him. About 45 feet down, a humpback whale scooped him up by accident, held him in its mouth for 30 to 40 seconds, then swam up and spat him out. He had heavy bruises, no broken bones, and left the hospital the same afternoon.
+
+A humpback can open its mouth about 10 feet wide, but its throat is roughly the size of a human fist and stretches to only about 15 inches, so it could not swallow a person. The one whale with a big enough throat is the sperm whale, which eats giant squid and can dive more than a mile deep.
+
+Note: the story is the diver's own account, as told to reporters. The cartoon scenes and characters are ours.
+Sources: NPR (June 12, 2021); National Geographic, "Most whales can't really swallow a human. Here's why."; Science News on sperm whales.
+3D models and textures: Poly Haven (CC0).
+
+#shorts #whatif #whale #ocean #truestory #didyouknow
+```
+
+---
+
+## 34
+**Title:** What If You Stepped Into Space Without a Spacesuit?
+**Backup titles:** His Spit Started to Boil · You Wouldn't Freeze in Space · 14 Seconds With No Air
+
+```
+What if you stepped into space without a spacesuit? You would not freeze solid and you would not explode. You would have about ten seconds before you pass out, and your body would start to swell.
+
+We know, because it really happened on the ground. In December 1966, a NASA spacesuit test inside a giant vacuum chamber went wrong when the suit's air hose came loose. The man inside stayed awake for about 14 seconds, and the last thing he remembered was the saliva on his tongue starting to boil. The chamber was quickly filled with air again, he woke up, and he went home for lunch.
+
+Note: a person can survive only about a minute or two in a vacuum, and only if the air comes back. Times are approximate and the scenes are simplified.
+Sources: Scientific American, "Survival in Space Unprotected Is Possible, Briefly"; Live Science; University of Houston, "Engines of Our Ingenuity" No. 2691.
+3D models and textures: Poly Haven (CC0). Earth textures: three.js examples.
+
+#shorts #whatif #space #nasa #truestory #didyouknow
+```

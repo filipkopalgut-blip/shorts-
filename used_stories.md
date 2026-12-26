@@ -34,3 +34,5 @@
 - Fredric Baur buried in a Pringles can (2008) - "Why an Inventor Was Buried in a Chip Can" (3D)
 - Dancing Plague of 1518, Strasbourg - "Why a Whole City Could Not Stop Dancing" (3D)
 - What if you jumped into a hole through the Earth (Kola borehole, 38-minute gravity tunnel) - "What If You Jumped Into a Hole Through the Earth?" (v32, s2 engine)
+- What if a whale swallowed you (Cape Cod lobster diver, 2021; sperm whale throat) - "What If a Whale Swallowed You?" (v33, s2 engine)
+- What if you stepped into space without a spacesuit (NASA vacuum chamber accident, Dec 1966) - "What If You Stepped Into Space Without a Spacesuit?" (v34, s2 engine)

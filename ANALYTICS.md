@@ -102,3 +102,8 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - 15k goal missed (~6,050 views by 16.12), so the format is now "What if you..." scenarios.
 - v32 is the first video in the new s2 engine. Big upgrades: real PBR textures, models and skies (Poly Haven); our own hand-drawn style characters with 10+ expressions and moving arms; 30 shots instead of about 10; depth of field, glowing rock, whip cuts; counters (miles, °F, mph).
 - v30 Pringles failed on 21.12 because the Metricool free plan (20 posts a month) was used up.
+
+## 26.12 two new Shorts (v33 whale, v34 space), waiting for the owner's approval
+- Metricool queue 25.-31.12 is empty; the free plan opens again on 1.1. v32 is also still waiting for approval. YTEV02: 18.12 9, 19.12 246, 20.12 3, 21.12 3, 22.12 3.
+- Both are "What if you..." hooks that turn into a true, checkable story (2021 diver, 1966 NASA test) with a joke on the last word.
+- Big upgrade: 35-40 shots per video, characters whose bodies change (swell, bandages, helmet, costumes), living creatures (whale, squid), bubbles, jets of air, boiling water, alarms.
