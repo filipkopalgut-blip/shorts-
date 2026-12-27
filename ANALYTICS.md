@@ -109,3 +109,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - Big upgrade: 35-40 shots per video, characters whose bodies change (swell, bandages, helmet, costumes), living creatures (whale, squid), bubbles, jets of air, boiling water, alarms.
 
 - 27.12 daily run: nothing new made, three finished Shorts (v32, v33, v34) wait for the owner's approval. Metricool queue empty 26.12-5.1. YTEV02: 21.12 3, 22.12 3; later days not reported yet.
+- 27.12: owner approved v32, v33 and v34. Scheduled in Metricool: v33 1.1. 19:00 (487959919), v34 1.1. 22:00 (487959973), v32 2.1. 19:00 (487960020). Next free slot: 2.1. 22:00. January count so far: 3 of 20.
