@@ -107,3 +107,5 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - Metricool queue 25.-31.12 is empty; the free plan opens again on 1.1. v32 is also still waiting for approval. YTEV02: 18.12 9, 19.12 246, 20.12 3, 21.12 3, 22.12 3.
 - Both are "What if you..." hooks that turn into a true, checkable story (2021 diver, 1966 NASA test) with a joke on the last word.
 - Big upgrade: 35-40 shots per video, characters whose bodies change (swell, bandages, helmet, costumes), living creatures (whale, squid), bubbles, jets of air, boiling water, alarms.
+
+- 27.12 daily run: nothing new made, three finished Shorts (v32, v33, v34) wait for the owner's approval. Metricool queue empty 26.12-5.1. YTEV02: 21.12 3, 22.12 3; later days not reported yet.
