@@ -577,3 +577,35 @@ Sources: Scientific American, "Survival in Space Unprotected Is Possible, Briefl
 
 #shorts #whatif #space #nasa #truestory #didyouknow
 ```
+
+## 35
+**Title:** What If You Got Struck by Lightning?
+**Backup titles:** Struck by Lightning Seven Times · Nine Out of Ten People Survive This · The Ranger the Clouds Followed
+
+```
+What if you got struck by lightning? The bolt heats the air to about five times the temperature of the surface of the sun. And yet about nine out of ten people survive, because much of the electricity can flash over the outside of the body.
+
+Roy Sullivan, a park ranger in Shenandoah National Park, Virginia, was hit seven times between 1942 and 1977. Guinness World Records lists him as the person struck by lightning the most times. The last one found him fishing, and right after it he had to fight off a bear.
+
+Note: many details, including the bears and the feeling that clouds were following him, come from Sullivan's own accounts. We show the strikes in a simplified way. Lightning is dangerous and many survivors have lasting injuries. When you hear thunder, go indoors.
+Sources: Guinness World Records, "The incredible story of the man who survived being struck by lightning seven times"; Wikipedia, "Roy Sullivan"; Outside magazine, "Body Electric"; Live Science.
+3D models and textures: Poly Haven (CC0).
+
+#shorts #whatif #lightning #truestory #history #didyouknow
+```
+
+## 36
+**Title:** What If You Tied 42 Balloons to Your Chair?
+**Backup titles:** He Flew a Lawn Chair to 16,000 Feet · Pilots Passed a Man in a Lawn Chair · The Rope Snapped at the Worst Time
+
+```
+What if you tied 42 balloons to a lawn chair and sat down? On July 2, 1982, a truck driver named Larry Walters really did it in California. He expected to float a little above the ground. Then his rope snapped, and he rose to about 16,000 feet.
+
+Two airline crews reported a man in a chair. Larry popped a few balloons with a pellet gun, dropped the gun, drifted down and got caught in power lines, which cut the electricity in part of Long Beach. He climbed down unhurt, the police were waiting, and he later paid a $1,500 penalty. The chair is now in the Smithsonian's collection.
+
+Note: accounts differ on some details, such as the planned height, the snacks and the exact order of events. The scenes are simplified and the airline shown is made up. Please do not try this. It was extremely dangerous.
+Sources: Guinness World Records, "Lawnchair Larry"; Smithsonian Air & Space magazine, "The Flying Lawn Chair"; Snopes; Wikipedia, "Lawnchair Larry flight".
+3D models and textures: Poly Haven (CC0).
+
+#shorts #whatif #balloons #truestory #history #didyouknow
+```

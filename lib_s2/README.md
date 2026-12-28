@@ -16,3 +16,7 @@ Set `fire:0` in the fx of flesh/mouth sets, otherwise pink is shifted to orange.
 Two videos at once: `WORK=/home/user/work/sNN bash lib_s2/setup.sh videos/vNN`; the 3-browser limit counts ALL running renders and previews.
 Keep heads above the caption (it sits at 70% of the height). `metal_plate` renders brown: use the painted `steel()` from v34 for clean metal.
 After a render run `python3 lib_s2/check.py <frames dir>` (no output = no black frames).
+Since v35 `props.js` has ready-made outdoor props: `car`, `house` (`.win` = window light), `fence`, `cloud`, `rain`, `bolt`, `pines`, `balloonChair`, `sign`-ready boxes and tubes. v35 = weather, forest, lake; v36 = backyard, evening street, sky above a city, cockpit.
+New in `char.js`: looks you, roy, larry, cop, cop2, pilot, pilot2, bear; pose extras `burn`, `soot`, `nobrow`, `xray`, `nohat`, `noshoe`; props rifle, rod, branch, can, cup, mic, book with own text (`bt`).
+`obj.visible` must be a real boolean: write `!!(...)`, because `0 && ...` gives 0 and the object stays visible.
+Shot phrases match their FIRST place in the script, so use a time in seconds when a phrase repeats.

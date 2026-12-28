@@ -36,3 +36,5 @@
 - What if you jumped into a hole through the Earth (Kola borehole, 38-minute gravity tunnel) - "What If You Jumped Into a Hole Through the Earth?" (v32, s2 engine)
 - What if a whale swallowed you (Cape Cod lobster diver, 2021; sperm whale throat) - "What If a Whale Swallowed You?" (v33, s2 engine)
 - What if you stepped into space without a spacesuit (NASA vacuum chamber accident, Dec 1966) - "What If You Stepped Into Space Without a Spacesuit?" (v34, s2 engine)
+- What if you got struck by lightning (Roy Sullivan, ranger hit seven times, 1942-1977) - "What If You Got Struck by Lightning?" (v35, s2 engine)
+- What if you tied 42 balloons to your chair (Larry Walters, 1982) - "What If You Tied 42 Balloons to Your Chair?" (v36, s2 engine)

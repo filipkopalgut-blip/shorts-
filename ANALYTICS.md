@@ -110,3 +110,8 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 
 - 27.12 daily run: nothing new made, three finished Shorts (v32, v33, v34) wait for the owner's approval. Metricool queue empty 26.12-5.1. YTEV02: 21.12 3, 22.12 3; later days not reported yet.
 - 27.12: owner approved v32, v33 and v34. Scheduled in Metricool: v33 1.1. 19:00 (487959919), v34 1.1. 22:00 (487959973), v32 2.1. 19:00 (487960020). Next free slot: 2.1. 22:00. January count so far: 3 of 20.
+
+## 28.12 two new Shorts (v35 lightning, v36 balloon chair), waiting for the owner's approval
+- Metricool queue 28.-31.12 is empty (free plan opens again on 1.1.). v33, v34 and v32 stay scheduled for 1.1. and 2.1. YTEV02: 22.12 3, 25.12 0; other days not reported.
+- Both open with "What if you..." and turn into one real person with a very odd story, like the old winners (Big Ben, Cook, Admiral).
+- Big upgrade: whole outdoor places instead of single rooms (backyard, street, forest, lake, sky with a city below), weather (rain, thunderclouds, lightning), light changes inside a shot, cars, houses, an airliner, 42 separate balloons, burning hair, a skeleton flash and a bear.
