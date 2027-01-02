@@ -119,3 +119,4 @@ Next: max 1 Short/day, same time; check YouTube Studio for restrictions and "sho
 - 30.12 daily run: nothing new made, v35 and v36 still wait for the owner's approval (reminder already sent on 29.12). Metricool queue unchanged. YTEV02: 26.12 2; later days not reported.
 - 31.12 daily run: nothing new made, v35 and v36 still wait for the owner's approval. Metricool queue unchanged (v33, v34 on 1.1., v32 on 2.1.). YTEV02: 26.12 2, 28.12 1.
 - 1.1.2027 daily run: nothing new made, both slots today are filled (v33 19:00, v34 22:00, both pending). v35 and v36 still wait for the owner's approval; the 2.1. 22:00 slot is empty until then. YTEV02: 28.12 1; later days not reported.
+- 2.1. daily run: v33 whale (youtube.com/shorts/_tx68d6BjwA) and v34 space (youtube.com/shorts/bvuImuIZBSw) PUBLISHED on 1.1.; v32 pending today 19:00. Nothing new made, v35 and v36 still wait for the owner's approval, so 22:00 today is empty. YTEV02: nothing reported after 28.12.
